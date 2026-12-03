@@ -1,0 +1,458 @@
+{
+  "time_utc": "2026-12-03T05:01:19.006629+00:00",
+  "method": "Python stdlib GLB container/accessor/embedding check; discrete geometric route checks. Not Khronos glTF Validator.",
+  "assets": [
+    {
+      "file": "buggy-balanced-lod1.glb",
+      "bytes": 2625868,
+      "sha256": "16b08cfe94d1cd6767134de5fb940772a2701f7940f13e5a10d5b048680dcb30",
+      "glb_header_and_buffer_bounds": "PASS",
+      "all_accessor_floats_finite": "PASS",
+      "all_images_embedded": "PASS",
+      "mesh_definitions": 5,
+      "mesh_nodes": 5,
+      "material_primitives_per_mesh_definition": 45,
+      "position_vertices_unique_accessors": 71375,
+      "triangles_mesh_definitions": 83936,
+      "triangles_all_nodes": 83936,
+      "materials": 14,
+      "embedded_images": 0,
+      "root_nodes": [
+        "APEX_07__SPEED__ROOT"
+      ],
+      "four_wheel_pivots": "PASS",
+      "wheel_pivots": [
+        {
+          "name": "WHEEL_FL__ROTATE_LOCAL_X",
+          "translation": [
+            -1.190000057220459,
+            0.6399999856948853,
+            -1.3799999952316284
+          ]
+        },
+        {
+          "name": "WHEEL_FR__ROTATE_LOCAL_X",
+          "translation": [
+            1.190000057220459,
+            0.6399999856948853,
+            -1.3799999952316284
+          ]
+        },
+        {
+          "name": "WHEEL_RL__ROTATE_LOCAL_X",
+          "translation": [
+            -1.190000057220459,
+            0.6399999856948853,
+            1.4199999570846558
+          ]
+        },
+        {
+          "name": "WHEEL_RR__ROTATE_LOCAL_X",
+          "translation": [
+            1.190000057220459,
+            0.6399999856948853,
+            1.4199999570846558
+          ]
+        }
+      ],
+      "variant_paint_factor": [
+        [
+          0.05999999865889549,
+          0.47999998927116394,
+          0.5899999737739563,
+          1
+        ]
+      ]
+    },
+    {
+      "file": "buggy-balanced.glb",
+      "bytes": 5389464,
+      "sha256": "21b97296933743967216acc86203e5277ee1c985cfe433ef6d1c910bcadb0fa1",
+      "glb_header_and_buffer_bounds": "PASS",
+      "all_accessor_floats_finite": "PASS",
+      "all_images_embedded": "PASS",
+      "mesh_definitions": 5,
+      "mesh_nodes": 5,
+      "material_primitives_per_mesh_definition": 45,
+      "position_vertices_unique_accessors": 143346,
+      "triangles_mesh_definitions": 204732,
+      "triangles_all_nodes": 204732,
+      "materials": 14,
+      "embedded_images": 0,
+      "root_nodes": [
+        "APEX_07__SPEED__ROOT"
+      ],
+      "four_wheel_pivots": "PASS",
+      "wheel_pivots": [
+        {
+          "name": "WHEEL_FL__ROTATE_LOCAL_X",
+          "translation": [
+            -1.190000057220459,
+            0.6399999856948853,
+            -1.3799999952316284
+          ]
+        },
+        {
+          "name": "WHEEL_FR__ROTATE_LOCAL_X",
+          "translation": [
+            1.190000057220459,
+            0.6399999856948853,
+            -1.3799999952316284
+          ]
+        },
+        {
+          "name": "WHEEL_RL__ROTATE_LOCAL_X",
+          "translation": [
+            -1.190000057220459,
+            0.6399999856948853,
+            1.4199999570846558
+          ]
+        },
+        {
+          "name": "WHEEL_RR__ROTATE_LOCAL_X",
+          "translation": [
+            1.190000057220459,
+            0.6399999856948853,
+            1.4199999570846558
+          ]
+        }
+      ],
+      "variant_paint_factor": [
+        [
+          0.05999999865889549,
+          0.47999998927116394,
+          0.5899999737739563,
+          1
+        ]
+      ]
+    },
+    {
+      "file": "buggy-drift-lod1.glb",
+      "bytes": 2625864,
+      "sha256": "1a41f2bcc7fb78f10d96633a84e265d1c77183ab672d4b72235ac051c894d584",
+      "glb_header_and_buffer_bounds": "PASS",
+      "all_accessor_floats_finite": "PASS",
+      "all_images_embedded": "PASS",
+      "mesh_definitions": 5,
+      "mesh_nodes": 5,
+      "material_primitives_per_mesh_definition": 45,
+      "position_vertices_unique_accessors": 71375,
+      "triangles_mesh_definitions": 83936,
+      "triangles_all_nodes": 83936,
+      "materials": 14,
+      "embedded_images": 0,
+      "root_nodes": [
+        "APEX_07__SPEED__ROOT"
+      ],
+      "four_wheel_pivots": "PASS",
+      "wheel_pivots": [
+        {
+          "name": "WHEEL_FL__ROTATE_LOCAL_X",
+          "translation": [
+            -1.190000057220459,
+            0.6399999856948853,
+            -1.3799999952316284
+          ]
+        },
+        {
+          "name": "WHEEL_FR__ROTATE_LOCAL_X",
+          "translation": [
+            1.190000057220459,
+            0.6399999856948853,
+            -1.3799999952316284
+          ]
+        },
+        {
+          "name": "WHEEL_RL__ROTATE_LOCAL_X",
+          "translation": [
+            -1.190000057220459,
+            0.6399999856948853,
+            1.4199999570846558
+          ]
+        },
+        {
+          "name": "WHEEL_RR__ROTATE_LOCAL_X",
+          "translation": [
+            1.190000057220459,
+            0.6399999856948853,
+            1.4199999570846558
+          ]
+        }
+      ],
+      "variant_paint_factor": [
+        [
+          0.3400000035762787,
+          0.06499999761581421,
+          0.6600000262260437,
+          1
+        ]
+      ]
+    },
+    {
+      "file": "buggy-drift.glb",
+      "bytes": 5389460,
+      "sha256": "b4bd383e2d98d60811c0112e01c8ce5050c7423d6eafa69873c6c404fa75ef88",
+      "glb_header_and_buffer_bounds": "PASS",
+      "all_accessor_floats_finite": "PASS",
+      "all_images_embedded": "PASS",
+      "mesh_definitions": 5,
+      "mesh_nodes": 5,
+      "material_primitives_per_mesh_definition": 45,
+      "position_vertices_unique_accessors": 143346,
+      "triangles_mesh_definitions": 204732,
+      "triangles_all_nodes": 204732,
+      "materials": 14,
+      "embedded_images": 0,
+      "root_nodes": [
+        "APEX_07__SPEED__ROOT"
+      ],
+      "four_wheel_pivots": "PASS",
+      "wheel_pivots": [
+        {
+          "name": "WHEEL_FL__ROTATE_LOCAL_X",
+          "translation": [
+            -1.190000057220459,
+            0.6399999856948853,
+            -1.3799999952316284
+          ]
+        },
+        {
+          "name": "WHEEL_FR__ROTATE_LOCAL_X",
+          "translation": [
+            1.190000057220459,
+            0.6399999856948853,
+            -1.3799999952316284
+          ]
+        },
+        {
+          "name": "WHEEL_RL__ROTATE_LOCAL_X",
+          "translation": [
+            -1.190000057220459,
+            0.6399999856948853,
+            1.4199999570846558
+          ]
+        },
+        {
+          "name": "WHEEL_RR__ROTATE_LOCAL_X",
+          "translation": [
+            1.190000057220459,
+            0.6399999856948853,
+            1.4199999570846558
+          ]
+        }
+      ],
+      "variant_paint_factor": [
+        [
+          0.3400000035762787,
+          0.06499999761581421,
+          0.6600000262260437,
+          1
+        ]
+      ]
+    },
+    {
+      "file": "buggy-lod1.glb",
+      "bytes": 2625864,
+      "sha256": "83b43b01d4b258dd0b3d62d61a8a06754329f582b0fef00549706caad449683d",
+      "glb_header_and_buffer_bounds": "PASS",
+      "all_accessor_floats_finite": "PASS",
+      "all_images_embedded": "PASS",
+      "mesh_definitions": 5,
+      "mesh_nodes": 5,
+      "material_primitives_per_mesh_definition": 45,
+      "position_vertices_unique_accessors": 71375,
+      "triangles_mesh_definitions": 83936,
+      "triangles_all_nodes": 83936,
+      "materials": 14,
+      "embedded_images": 0,
+      "root_nodes": [
+        "APEX_07__SPEED__ROOT"
+      ],
+      "four_wheel_pivots": "PASS",
+      "wheel_pivots": [
+        {
+          "name": "WHEEL_FL__ROTATE_LOCAL_X",
+          "translation": [
+            -1.190000057220459,
+            0.6399999856948853,
+            -1.3799999952316284
+          ]
+        },
+        {
+          "name": "WHEEL_FR__ROTATE_LOCAL_X",
+          "translation": [
+            1.190000057220459,
+            0.6399999856948853,
+            -1.3799999952316284
+          ]
+        },
+        {
+          "name": "WHEEL_RL__ROTATE_LOCAL_X",
+          "translation": [
+            -1.190000057220459,
+            0.6399999856948853,
+            1.4199999570846558
+          ]
+        },
+        {
+          "name": "WHEEL_RR__ROTATE_LOCAL_X",
+          "translation": [
+            1.190000057220459,
+            0.6399999856948853,
+            1.4199999570846558
+          ]
+        }
+      ],
+      "variant_paint_factor": [
+        [
+          0.9399999976158142,
+          0.20499999821186066,
+          0.02500000037252903,
+          1
+        ]
+      ]
+    },
+    {
+      "file": "buggy.glb",
+      "bytes": 5389460,
+      "sha256": "45db4f2fd6fee4fdf774015b06ca9dc22861340fa24d65ef5ae3b73fd0febc62",
+      "glb_header_and_buffer_bounds": "PASS",
+      "all_accessor_floats_finite": "PASS",
+      "all_images_embedded": "PASS",
+      "mesh_definitions": 5,
+      "mesh_nodes": 5,
+      "material_primitives_per_mesh_definition": 45,
+      "position_vertices_unique_accessors": 143346,
+      "triangles_mesh_definitions": 204732,
+      "triangles_all_nodes": 204732,
+      "materials": 14,
+      "embedded_images": 0,
+      "root_nodes": [
+        "APEX_07__SPEED__ROOT"
+      ],
+      "four_wheel_pivots": "PASS",
+      "wheel_pivots": [
+        {
+          "name": "WHEEL_FL__ROTATE_LOCAL_X",
+          "translation": [
+            -1.190000057220459,
+            0.6399999856948853,
+            -1.3799999952316284
+          ]
+        },
+        {
+          "name": "WHEEL_FR__ROTATE_LOCAL_X",
+          "translation": [
+            1.190000057220459,
+            0.6399999856948853,
+            -1.3799999952316284
+          ]
+        },
+        {
+          "name": "WHEEL_RL__ROTATE_LOCAL_X",
+          "translation": [
+            -1.190000057220459,
+            0.6399999856948853,
+            1.4199999570846558
+          ]
+        },
+        {
+          "name": "WHEEL_RR__ROTATE_LOCAL_X",
+          "translation": [
+            1.190000057220459,
+            0.6399999856948853,
+            1.4199999570846558
+          ]
+        }
+      ],
+      "variant_paint_factor": [
+        [
+          0.9399999976158142,
+          0.20499999821186066,
+          0.02500000037252903,
+          1
+        ]
+      ]
+    },
+    {
+      "file": "track-collision.glb",
+      "bytes": 65732,
+      "sha256": "1037a14615fe0bc4b9c16787bce322f398c71d132f2b2eeb99f3c199d96b5d79",
+      "glb_header_and_buffer_bounds": "PASS",
+      "all_accessor_floats_finite": "PASS",
+      "all_images_embedded": "PASS",
+      "mesh_definitions": 1,
+      "mesh_nodes": 1,
+      "material_primitives_per_mesh_definition": 1,
+      "position_vertices_unique_accessors": 2400,
+      "triangles_mesh_definitions": 1200,
+      "triangles_all_nodes": 1200,
+      "materials": 0,
+      "embedded_images": 0,
+      "root_nodes": [
+        "TRACK_COLLISION__BANKED_3D"
+      ]
+    },
+    {
+      "file": "track.glb",
+      "bytes": 10747448,
+      "sha256": "ec36db3c4f731e80393af464ae750700737526c6dc564d73ebd3e92ec5f6355b",
+      "glb_header_and_buffer_bounds": "PASS",
+      "all_accessor_floats_finite": "PASS",
+      "all_images_embedded": "PASS",
+      "mesh_definitions": 320,
+      "mesh_nodes": 738,
+      "material_primitives_per_mesh_definition": 322,
+      "position_vertices_unique_accessors": 187774,
+      "triangles_mesh_definitions": 221950,
+      "triangles_all_nodes": 226966,
+      "materials": 9,
+      "embedded_images": 2,
+      "root_nodes": [
+        "SUNSET_COAST_CIRCUIT__ROOT"
+      ]
+    },
+    {
+      "file": "world.glb",
+      "bytes": 9991316,
+      "sha256": "66716f4d46bbeb367ce7734a111e13d87f6b10ac60366708a686ab2f5c87ea32",
+      "glb_header_and_buffer_bounds": "PASS",
+      "all_accessor_floats_finite": "PASS",
+      "all_images_embedded": "PASS",
+      "mesh_definitions": 356,
+      "mesh_nodes": 988,
+      "material_primitives_per_mesh_definition": 385,
+      "position_vertices_unique_accessors": 172755,
+      "triangles_mesh_definitions": 206054,
+      "triangles_all_nodes": 993752,
+      "materials": 39,
+      "embedded_images": 8,
+      "root_nodes": [
+        "SUNSET_COAST_WORLD__ROOT"
+      ]
+    }
+  ],
+  "failures": [],
+  "track_geometry": {
+    "turn_count": 12,
+    "checkpoints": 48,
+    "sectors_metadata": 3,
+    "centerline_samples": 1200,
+    "length_m": 1365.214,
+    "height_min_m": 1.5003586867136152,
+    "height_max_m": 25.007220341915016,
+    "height_range_m": 23.5068616552014,
+    "max_bank_deg": 13.134436457509157,
+    "max_centerline_grade_percent": 29.27911154518037,
+    "seam_step_m": 1.1375862396527514,
+    "nominal_sample_spacing_m": 1.1376785554599338,
+    "nearest_nonlocal_centerline_distance_m": 23.608861733564705,
+    "nearest_nonlocal_pair": [
+      291,
+      318
+    ],
+    "no_nonlocal_centerline_overlap_at_3_sample_resolution": "PASS",
+    "physical_drive_test": "NOT VERIFIED"
+  },
+  "freshness_anchor_preserved": "PASS"
+}

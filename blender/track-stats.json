@@ -1,0 +1,4438 @@
+{
+  "model": "track",
+  "vertices_evaluated_instances": 145376,
+  "polygons_evaluated_instances": 119653,
+  "triangles_evaluated_instances": 226966,
+  "mesh_objects": 738,
+  "unique_source_meshes": 318,
+  "objects": [
+    {
+      "name": "ROAD_SURFACE__3D_ASPHALT__COLLIDABLE",
+      "vertices": 6000,
+      "polygons": 4800,
+      "triangles": 9600
+    },
+    {
+      "name": "Road deck fascia",
+      "vertices": 2400,
+      "polygons": 1200,
+      "triangles": 2400
+    },
+    {
+      "name": "Road deck fascia.001",
+      "vertices": 2400,
+      "polygons": 1200,
+      "triangles": 2400
+    },
+    {
+      "name": "Continuous edge line",
+      "vertices": 4800,
+      "polygons": 1200,
+      "triangles": 2400
+    },
+    {
+      "name": "Continuous edge line.001",
+      "vertices": 4800,
+      "polygons": 1200,
+      "triangles": 2400
+    },
+    {
+      "name": "Broken lane guide",
+      "vertices": 1852,
+      "polygons": 463,
+      "triangles": 926
+    },
+    {
+      "name": "Raised alternating kerb",
+      "vertices": 2080,
+      "polygons": 520,
+      "triangles": 1040
+    },
+    {
+      "name": "Raised alternating kerb.001",
+      "vertices": 2080,
+      "polygons": 520,
+      "triangles": 1040
+    },
+    {
+      "name": "Folded galvanised W-beam",
+      "vertices": 6000,
+      "polygons": 4800,
+      "triangles": 9600
+    },
+    {
+      "name": "Guardrail post template",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Amber barrier reflector",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.001",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.002",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.003",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.004",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.005",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.006",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.007",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.002",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.008",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.009",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.010",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.011",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.003",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.012",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.013",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.014",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.015",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.004",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.016",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.017",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.018",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.019",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.005",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.020",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.021",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.022",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.023",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.006",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.024",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.025",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.026",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.027",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.007",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.028",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.029",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.030",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.031",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.008",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.032",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.033",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.034",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.035",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.009",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.036",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.037",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.038",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.039",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.010",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.040",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.041",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.042",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.043",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.011",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.044",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.045",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.046",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.047",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.012",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.048",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.049",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.050",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.051",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.013",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.052",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.053",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.054",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.055",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.014",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.056",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.057",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.058",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.059",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.015",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.060",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.061",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.062",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.063",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.016",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.064",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.065",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.066",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.067",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.017",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.068",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.069",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.070",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.071",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.018",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.072",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.073",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.074",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.075",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.019",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.076",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.077",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.078",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.079",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.020",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.080",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.081",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.082",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.083",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.021",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.084",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.085",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.086",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.087",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.022",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.088",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.089",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.090",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.091",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.023",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.092",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.093",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.094",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.095",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.024",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.096",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.097",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.098",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.099",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.025",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.100",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.101",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.102",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.103",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.026",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.104",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.105",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.106",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.107",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.027",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.108",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.109",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.110",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.111",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.028",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.112",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.113",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.114",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.115",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.029",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.116",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.117",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.118",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.119",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.030",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.120",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.121",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.122",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.123",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.031",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.124",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.125",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.126",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.127",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.032",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.128",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.129",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.130",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.131",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.033",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.132",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.133",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.134",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.135",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.034",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.136",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.137",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.138",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.139",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.035",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.140",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.141",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.142",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.143",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.036",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.144",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.145",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.146",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.147",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.037",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.148",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.149",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.150",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.151",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.038",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.152",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.153",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.154",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.155",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.039",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.156",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.157",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.158",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.159",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.040",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.160",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.161",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.162",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.163",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.041",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.164",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.165",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.166",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.167",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.042",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.168",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.169",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.170",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.171",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.043",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.172",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.173",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.174",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.175",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.044",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.176",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.177",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.178",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.179",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.045",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.180",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.181",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.182",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.183",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.046",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.184",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.185",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.186",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.187",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.047",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.188",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.189",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.190",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.191",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.048",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.192",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.193",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.194",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.195",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.049",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.196",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.197",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.198",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.199",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.050",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.200",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.201",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.202",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.203",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.051",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.204",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.205",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.206",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.207",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.052",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.208",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.209",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Folded galvanised W-beam.001",
+      "vertices": 6000,
+      "polygons": 4800,
+      "triangles": 9600
+    },
+    {
+      "name": "Guardrail post template.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Amber barrier reflector.053",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.210",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.211",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.212",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.213",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.054",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.214",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.215",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.216",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.217",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.055",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.218",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.219",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.220",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.221",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.056",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.222",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.223",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.224",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.225",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.057",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.226",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.227",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.228",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.229",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.058",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.230",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.231",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.232",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.233",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.059",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.234",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.235",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.236",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.237",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.060",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.238",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.239",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.240",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.241",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.061",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.242",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.243",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.244",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.245",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.062",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.246",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.247",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.248",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.249",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.063",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.250",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.251",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.252",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.253",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.064",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.254",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.255",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.256",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.257",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.065",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.258",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.259",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.260",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.261",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.066",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.262",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.263",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.264",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.265",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.067",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.266",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.267",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.268",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.269",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.068",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.270",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.271",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.272",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.273",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.069",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.274",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.275",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.276",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.277",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.070",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.278",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.279",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.280",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.281",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.071",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.282",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.283",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.284",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.285",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.072",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.286",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.287",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.288",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.289",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.073",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.290",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.291",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.292",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.293",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.074",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.294",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.295",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.296",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.297",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.075",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.298",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.299",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.300",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.301",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.076",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.302",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.303",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.304",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.305",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.077",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.306",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.307",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.308",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.309",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.078",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.310",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.311",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.312",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.313",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.079",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.314",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.315",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.316",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.317",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.080",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.318",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.319",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.320",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.321",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.081",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.322",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.323",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.324",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.325",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.082",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.326",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.327",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.328",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.329",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.083",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.330",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.331",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.332",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.333",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.084",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.334",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.335",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.336",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.337",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.085",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.338",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.339",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.340",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.341",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.086",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.342",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.343",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.344",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.345",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.087",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.346",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.347",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.348",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.349",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.088",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.350",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.351",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.352",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.353",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.089",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.354",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.355",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.356",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.357",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.090",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.358",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.359",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.360",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.361",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.091",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.362",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.363",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.364",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.365",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.092",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.366",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.367",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.368",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.369",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.093",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.370",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.371",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.372",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.373",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.094",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.374",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.375",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.376",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.377",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.095",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.378",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.379",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.380",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.381",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.096",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.382",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.383",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.384",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.385",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.097",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.386",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.387",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.388",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.389",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.098",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.390",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.391",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.392",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.393",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.099",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.394",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.395",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.396",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.397",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.100",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.398",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.399",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.400",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.401",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.101",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.402",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.403",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.404",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.405",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.102",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.406",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.407",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.408",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.409",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.103",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.410",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.411",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.412",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.413",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.104",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.414",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.415",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.416",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.417",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Amber barrier reflector.105",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Guardrail post.418",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Guardrail post.419",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Bridge transverse steel box girder",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Saltwater bridge pier",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Saltwater bridge pier.001",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Bridge transverse steel box girder.001",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Saltwater bridge pier.002",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing.002",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Saltwater bridge pier.003",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing.003",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Bridge transverse steel box girder.002",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Saltwater bridge pier.004",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing.004",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Saltwater bridge pier.005",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing.005",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Bridge transverse steel box girder.003",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Saltwater bridge pier.006",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing.006",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Saltwater bridge pier.007",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing.007",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Bridge transverse steel box girder.004",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Saltwater bridge pier.008",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing.008",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Saltwater bridge pier.009",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing.009",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Bridge transverse steel box girder.005",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Saltwater bridge pier.010",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing.010",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Saltwater bridge pier.011",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing.011",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Bridge transverse steel box girder.006",
+      "vertices": 8,
+      "polygons": 6,
+      "triangles": 12
+    },
+    {
+      "name": "Saltwater bridge pier.012",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing.012",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Saltwater bridge pier.013",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Bridge pier wave footing.013",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Bridge tension beam",
+      "vertices": 168,
+      "polygons": 162,
+      "triangles": 332
+    },
+    {
+      "name": "Bridge tension beam.001",
+      "vertices": 168,
+      "polygons": 162,
+      "triangles": 332
+    },
+    {
+      "name": "Start finish checker",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.001",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.002",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.003",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.004",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.005",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.006",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.007",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.008",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.009",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.010",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.011",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.012",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.013",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.014",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.015",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.016",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.017",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.018",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.019",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.020",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.021",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.022",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.023",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.024",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.025",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.026",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.027",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.028",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.029",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.030",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.031",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.032",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.033",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.034",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.035",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.036",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.037",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.038",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.039",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.040",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.041",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.042",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.043",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.044",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.045",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.046",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.047",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.048",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.049",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.050",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.051",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.052",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.053",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.054",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.055",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.056",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.057",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.058",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.059",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.060",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.061",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.062",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start finish checker.063",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid transverse paint",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.001",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid transverse paint.001",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.002",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.003",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid transverse paint.002",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.004",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.005",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid transverse paint.003",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.006",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.007",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid transverse paint.004",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.008",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.009",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid transverse paint.005",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.010",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.011",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid transverse paint.006",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.012",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.013",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid transverse paint.007",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.014",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Grid box edge.015",
+      "vertices": 4,
+      "polygons": 1,
+      "triangles": 2
+    },
+    {
+      "name": "Start gantry tubular leg",
+      "vertices": 32,
+      "polygons": 18,
+      "triangles": 60
+    },
+    {
+      "name": "Gantry foot anchorage",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Start gantry tubular leg.001",
+      "vertices": 32,
+      "polygons": 18,
+      "triangles": 60
+    },
+    {
+      "name": "Gantry foot anchorage.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Start gantry upper span",
+      "vertices": 32,
+      "polygons": 18,
+      "triangles": 60
+    },
+    {
+      "name": "Start gantry lower span",
+      "vertices": 32,
+      "polygons": 18,
+      "triangles": 60
+    },
+    {
+      "name": "Gantry triangulation",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Gantry triangulation.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Gantry triangulation.002",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Gantry triangulation.003",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Gantry triangulation.004",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Gantry triangulation.005",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Gantry triangulation.006",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Gantry triangulation.007",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Gantry triangulation.008",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Gantry triangulation.009",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Gantry triangulation.010",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Gantry triangulation.011",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Start branded fascia",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "SUNSET APEX GP gantry lettering",
+      "vertices": 8414,
+      "polygons": 7777,
+      "triangles": 14388
+    },
+    {
+      "name": "Circuit gantry lettering",
+      "vertices": 14994,
+      "polygons": 13863,
+      "triangles": 25644
+    },
+    {
+      "name": "Corner board pole",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Turn board",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Corner number",
+      "vertices": 1400,
+      "polygons": 1296,
+      "triangles": 2396
+    },
+    {
+      "name": "Corner board pole.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Turn board.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Corner number.001",
+      "vertices": 2590,
+      "polygons": 2401,
+      "triangles": 4436
+    },
+    {
+      "name": "Corner board pole.002",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Turn board.002",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Corner number.002",
+      "vertices": 3402,
+      "polygons": 3155,
+      "triangles": 5828
+    },
+    {
+      "name": "Corner board pole.003",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Turn board.003",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Corner number.003",
+      "vertices": 1554,
+      "polygons": 1443,
+      "triangles": 2664
+    },
+    {
+      "name": "Corner board pole.004",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Turn board.004",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Corner number.004",
+      "vertices": 2436,
+      "polygons": 2258,
+      "triangles": 4172
+    },
+    {
+      "name": "Corner board pole.005",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Turn board.005",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Corner number.005",
+      "vertices": 3038,
+      "polygons": 2821,
+      "triangles": 5208
+    },
+    {
+      "name": "Corner board pole.006",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Turn board.006",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Corner number.006",
+      "vertices": 1428,
+      "polygons": 1322,
+      "triangles": 2444
+    },
+    {
+      "name": "Corner board pole.007",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Turn board.007",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Corner number.007",
+      "vertices": 4032,
+      "polygons": 3748,
+      "triangles": 6916
+    },
+    {
+      "name": "Corner board pole.008",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Turn board.008",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Corner number.008",
+      "vertices": 3206,
+      "polygons": 2977,
+      "triangles": 5496
+    },
+    {
+      "name": "Corner board pole.009",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Turn board.009",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Corner number.009",
+      "vertices": 1400,
+      "polygons": 1296,
+      "triangles": 2396
+    },
+    {
+      "name": "Corner board pole.010",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Turn board.010",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Corner number.010",
+      "vertices": 112,
+      "polygons": 96,
+      "triangles": 184
+    },
+    {
+      "name": "Corner board pole.011",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Turn board.011",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Corner number.011",
+      "vertices": 1302,
+      "polygons": 1201,
+      "triangles": 2224
+    },
+    {
+      "name": "Feature sign pole",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "SUNSET CLIMB sign backing",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "SUNSET CLIMB lettering",
+      "vertices": 8134,
+      "polygons": 7517,
+      "triangles": 13908
+    },
+    {
+      "name": "Feature sign pole.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "BLIND CREST sign backing",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "BLIND CREST lettering",
+      "vertices": 7196,
+      "polygons": 6658,
+      "triangles": 12312
+    },
+    {
+      "name": "Feature sign pole.002",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "OCEAN BRIDGE sign backing",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "OCEAN BRIDGE lettering",
+      "vertices": 8386,
+      "polygons": 7767,
+      "triangles": 14356
+    },
+    {
+      "name": "Feature sign pole.003",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "BUMPY COAST sign backing",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "BUMPY COAST lettering",
+      "vertices": 8386,
+      "polygons": 7767,
+      "triangles": 14356
+    },
+    {
+      "name": "Feature sign pole.004",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "DIP VALLEY sign backing",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "DIP VALLEY lettering",
+      "vertices": 2310,
+      "polygons": 2121,
+      "triangles": 3936
+    },
+    {
+      "name": "Feature sign pole.005",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "FINAL CHICANE sign backing",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "FINAL CHICANE lettering",
+      "vertices": 4004,
+      "polygons": 3678,
+      "triangles": 6824
+    }
+  ]
+}

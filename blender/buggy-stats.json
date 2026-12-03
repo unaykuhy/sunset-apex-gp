@@ -1,0 +1,3652 @@
+{
+  "model": "buggy",
+  "vertices_evaluated_instances": 114964,
+  "polygons_evaluated_instances": 105614,
+  "triangles_evaluated_instances": 204732,
+  "mesh_objects": 607,
+  "unique_source_meshes": 607,
+  "objects": [
+    {
+      "name": "Belly skid plate",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Underbody composite tub",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Chassis lower rail",
+      "vertices": 48,
+      "polygons": 38,
+      "triangles": 92
+    },
+    {
+      "name": "Upper side-impact rail",
+      "vertices": 48,
+      "polygons": 38,
+      "triangles": 92
+    },
+    {
+      "name": "Chassis diagonal",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Chassis diagonal.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Chassis diagonal.002",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Chassis diagonal.003",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Chassis lower rail.001",
+      "vertices": 48,
+      "polygons": 38,
+      "triangles": 92
+    },
+    {
+      "name": "Upper side-impact rail.001",
+      "vertices": 48,
+      "polygons": 38,
+      "triangles": 92
+    },
+    {
+      "name": "Chassis diagonal.004",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Chassis diagonal.005",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Chassis diagonal.006",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Chassis diagonal.007",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Tub cross-member",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Tub cross-member.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Tub cross-member.002",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Tub cross-member.003",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Sculpted aerodynamic nose",
+      "vertices": 218,
+      "polygons": 218,
+      "triangles": 432
+    },
+    {
+      "name": "Engine rear body shoulder",
+      "vertices": 216,
+      "polygons": 216,
+      "triangles": 428
+    },
+    {
+      "name": "Formed side protection panel",
+      "vertices": 112,
+      "polygons": 112,
+      "triangles": 220
+    },
+    {
+      "name": "Ivory side accent",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Carbon rock slider",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Race number 07 \u2014 side",
+      "vertices": 1428,
+      "polygons": 1322,
+      "triangles": 2444
+    },
+    {
+      "name": "APEX side lettering",
+      "vertices": 1274,
+      "polygons": 1175,
+      "triangles": 2176
+    },
+    {
+      "name": "Formed side protection panel.001",
+      "vertices": 112,
+      "polygons": 112,
+      "triangles": 220
+    },
+    {
+      "name": "Ivory side accent.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Carbon rock slider.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Race number 07 \u2014 side.001",
+      "vertices": 1428,
+      "polygons": 1322,
+      "triangles": 2444
+    },
+    {
+      "name": "APEX side lettering.001",
+      "vertices": 1274,
+      "polygons": 1175,
+      "triangles": 2176
+    },
+    {
+      "name": "Hood race number",
+      "vertices": 1428,
+      "polygons": 1322,
+      "triangles": 2444
+    },
+    {
+      "name": "Hood seam",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Quarter-turn body fastener",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Fastener slot",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Quarter-turn body fastener.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Fastener slot.001",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Hood seam.001",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Quarter-turn body fastener.002",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Fastener slot.002",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Quarter-turn body fastener.003",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Fastener slot.003",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Main bent roll hoop",
+      "vertices": 96,
+      "polygons": 86,
+      "triangles": 188
+    },
+    {
+      "name": "Main bent roll hoop.001",
+      "vertices": 96,
+      "polygons": 86,
+      "triangles": 188
+    },
+    {
+      "name": "Upper longitudinal cage rail",
+      "vertices": 36,
+      "polygons": 26,
+      "triangles": 68
+    },
+    {
+      "name": "Rear cage buttress",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Side opening diagonal",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Cage A pillar tie",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Upper longitudinal cage rail.001",
+      "vertices": 36,
+      "polygons": 26,
+      "triangles": 68
+    },
+    {
+      "name": "Rear cage buttress.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Side opening diagonal.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Cage A pillar tie.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Rear cage X brace",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Rear cage X brace.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Crowned floating metal roof",
+      "vertices": 128,
+      "polygons": 126,
+      "triangles": 252
+    },
+    {
+      "name": "Roof race number",
+      "vertices": 1428,
+      "polygons": 1322,
+      "triangles": 2444
+    },
+    {
+      "name": "Roof SUNSET APEX",
+      "vertices": 6202,
+      "polygons": 5727,
+      "triangles": 10600
+    },
+    {
+      "name": "Bucket seat lower cushion",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Contoured tall seat back",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Integrated head restraint",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Seat hip bolster",
+      "vertices": 182,
+      "polygons": 200,
+      "triangles": 360
+    },
+    {
+      "name": "Five-point shoulder harness",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Harness lap belt",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Seat hip bolster.001",
+      "vertices": 182,
+      "polygons": 200,
+      "triangles": 360
+    },
+    {
+      "name": "Five-point shoulder harness.001",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Harness lap belt.001",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Harness buckle",
+      "vertices": 32,
+      "polygons": 18,
+      "triangles": 60
+    },
+    {
+      "name": "Bucket seat lower cushion.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Contoured tall seat back.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Integrated head restraint.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Seat hip bolster.002",
+      "vertices": 182,
+      "polygons": 200,
+      "triangles": 360
+    },
+    {
+      "name": "Five-point shoulder harness.002",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Harness lap belt.002",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Seat hip bolster.003",
+      "vertices": 182,
+      "polygons": 200,
+      "triangles": 360
+    },
+    {
+      "name": "Five-point shoulder harness.003",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Harness lap belt.003",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Harness buckle.001",
+      "vertices": 32,
+      "polygons": 18,
+      "triangles": 60
+    },
+    {
+      "name": "Carbon dashboard crossbeam",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Dashboard digital display",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Digital speed display",
+      "vertices": 4032,
+      "polygons": 3744,
+      "triangles": 6912
+    },
+    {
+      "name": "Steering column",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Suede steering wheel",
+      "vertices": 320,
+      "polygons": 320,
+      "triangles": 640
+    },
+    {
+      "name": "Steering spoke",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Steering spoke.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Steering spoke.002",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Steering hub",
+      "vertices": 40,
+      "polygons": 22,
+      "triangles": 76
+    },
+    {
+      "name": "Sequential shift lever",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Shift knob",
+      "vertices": 266,
+      "polygons": 288,
+      "triangles": 528
+    },
+    {
+      "name": "Passenger safety net vertical",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Passenger safety net vertical.001",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Passenger safety net vertical.002",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Passenger safety net vertical.003",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Passenger safety net vertical.004",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Passenger safety net vertical.005",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Passenger safety net vertical.006",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Passenger safety net vertical.007",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Passenger safety net vertical.008",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Passenger safety net horizontal",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Passenger safety net horizontal.001",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Passenger safety net horizontal.002",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Passenger safety net horizontal.003",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Passenger safety net horizontal.004",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Transaxle differential",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Rear engine block",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "V-bank cam cover",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Engine cover bolt",
+      "vertices": 20,
+      "polygons": 12,
+      "triangles": 36
+    },
+    {
+      "name": "Stainless exhaust header",
+      "vertices": 40,
+      "polygons": 32,
+      "triangles": 76
+    },
+    {
+      "name": "Engine cover bolt.001",
+      "vertices": 20,
+      "polygons": 12,
+      "triangles": 36
+    },
+    {
+      "name": "Stainless exhaust header.001",
+      "vertices": 40,
+      "polygons": 32,
+      "triangles": 76
+    },
+    {
+      "name": "Engine cover bolt.002",
+      "vertices": 20,
+      "polygons": 12,
+      "triangles": 36
+    },
+    {
+      "name": "Stainless exhaust header.002",
+      "vertices": 40,
+      "polygons": 32,
+      "triangles": 76
+    },
+    {
+      "name": "Exhaust silencer",
+      "vertices": 48,
+      "polygons": 26,
+      "triangles": 92
+    },
+    {
+      "name": "Dark exhaust outlet",
+      "vertices": 48,
+      "polygons": 26,
+      "triangles": 92
+    },
+    {
+      "name": "V-bank cam cover.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Engine cover bolt.003",
+      "vertices": 20,
+      "polygons": 12,
+      "triangles": 36
+    },
+    {
+      "name": "Stainless exhaust header.003",
+      "vertices": 40,
+      "polygons": 32,
+      "triangles": 76
+    },
+    {
+      "name": "Engine cover bolt.004",
+      "vertices": 20,
+      "polygons": 12,
+      "triangles": 36
+    },
+    {
+      "name": "Stainless exhaust header.004",
+      "vertices": 40,
+      "polygons": 32,
+      "triangles": 76
+    },
+    {
+      "name": "Engine cover bolt.005",
+      "vertices": 20,
+      "polygons": 12,
+      "triangles": 36
+    },
+    {
+      "name": "Stainless exhaust header.005",
+      "vertices": 40,
+      "polygons": 32,
+      "triangles": 76
+    },
+    {
+      "name": "Exhaust silencer.001",
+      "vertices": 48,
+      "polygons": 26,
+      "triangles": 92
+    },
+    {
+      "name": "Dark exhaust outlet.001",
+      "vertices": 48,
+      "polygons": 26,
+      "triangles": 92
+    },
+    {
+      "name": "Tilted rear radiator",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Radiator cooling fin",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.001",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.002",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.003",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.004",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.005",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.006",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.007",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.008",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.009",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.010",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.011",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.012",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.013",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.014",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.015",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.016",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.017",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.018",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.019",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.020",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fin.021",
+      "vertices": 10,
+      "polygons": 7,
+      "triangles": 16
+    },
+    {
+      "name": "Radiator cooling fan surround",
+      "vertices": 192,
+      "polygons": 192,
+      "triangles": 384
+    },
+    {
+      "name": "Cooling fan blade",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Cooling fan blade.001",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Cooling fan blade.002",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Cooling fan blade.003",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Cooling fan blade.004",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Cooling fan blade.005",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Cooling fan blade.006",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Air intake snorkel",
+      "vertices": 42,
+      "polygons": 30,
+      "triangles": 80
+    },
+    {
+      "name": "Intake rain cap",
+      "vertices": 266,
+      "polygons": 288,
+      "triangles": 528
+    },
+    {
+      "name": "Tubular impact bumper",
+      "vertices": 48,
+      "polygons": 38,
+      "triangles": 92
+    },
+    {
+      "name": "Tubular impact bumper.001",
+      "vertices": 48,
+      "polygons": 38,
+      "triangles": 92
+    },
+    {
+      "name": "Front LED housing",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Projector LED",
+      "vertices": 86,
+      "polygons": 96,
+      "triangles": 168
+    },
+    {
+      "name": "Projector LED.001",
+      "vertices": 86,
+      "polygons": 96,
+      "triangles": 168
+    },
+    {
+      "name": "Projector LED.002",
+      "vertices": 86,
+      "polygons": 96,
+      "triangles": 168
+    },
+    {
+      "name": "Projector LED.003",
+      "vertices": 86,
+      "polygons": 96,
+      "triangles": 168
+    },
+    {
+      "name": "Rear LED brake housing",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Rear brake strip",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Front LED housing.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Projector LED.004",
+      "vertices": 86,
+      "polygons": 96,
+      "triangles": 168
+    },
+    {
+      "name": "Projector LED.005",
+      "vertices": 86,
+      "polygons": 96,
+      "triangles": 168
+    },
+    {
+      "name": "Projector LED.006",
+      "vertices": 86,
+      "polygons": 96,
+      "triangles": 168
+    },
+    {
+      "name": "Projector LED.007",
+      "vertices": 86,
+      "polygons": 96,
+      "triangles": 168
+    },
+    {
+      "name": "Rear LED brake housing.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Rear brake strip.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Roof lightbar frame",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Lightbar lens",
+      "vertices": 62,
+      "polygons": 72,
+      "triangles": 120
+    },
+    {
+      "name": "Lightbar lens.001",
+      "vertices": 62,
+      "polygons": 72,
+      "triangles": 120
+    },
+    {
+      "name": "Lightbar lens.002",
+      "vertices": 62,
+      "polygons": 72,
+      "triangles": 120
+    },
+    {
+      "name": "Lightbar lens.003",
+      "vertices": 62,
+      "polygons": 72,
+      "triangles": 120
+    },
+    {
+      "name": "Lightbar lens.004",
+      "vertices": 62,
+      "polygons": 72,
+      "triangles": 120
+    },
+    {
+      "name": "Lightbar lens.005",
+      "vertices": 62,
+      "polygons": 72,
+      "triangles": 120
+    },
+    {
+      "name": "Lightbar lens.006",
+      "vertices": 62,
+      "polygons": 72,
+      "triangles": 120
+    },
+    {
+      "name": "Lightbar lens.007",
+      "vertices": 62,
+      "polygons": 72,
+      "triangles": 120
+    },
+    {
+      "name": "Lightbar lens.008",
+      "vertices": 62,
+      "polygons": 72,
+      "triangles": 120
+    },
+    {
+      "name": "Lightbar lens.009",
+      "vertices": 62,
+      "polygons": 72,
+      "triangles": 120
+    },
+    {
+      "name": "Lightbar lens.010",
+      "vertices": 62,
+      "polygons": 72,
+      "triangles": 120
+    },
+    {
+      "name": "Lightbar lens.011",
+      "vertices": 62,
+      "polygons": 72,
+      "triangles": 120
+    },
+    {
+      "name": "Front tow ring",
+      "vertices": 144,
+      "polygons": 144,
+      "triangles": 288
+    },
+    {
+      "name": "TERRA radial tire carcass",
+      "vertices": 800,
+      "polygons": 720,
+      "triangles": 1440
+    },
+    {
+      "name": "132 geometric chevron tread lugs",
+      "vertices": 1056,
+      "polygons": 792,
+      "triangles": 1584
+    },
+    {
+      "name": "Raised tire sidewall rib",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Raised tire shoulder rib",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Wheel inner barrel",
+      "vertices": 96,
+      "polygons": 50,
+      "triangles": 188
+    },
+    {
+      "name": "Orange beadlock ring",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Machined rim lip",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Beadlock hex bolt",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.001",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.002",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.003",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.004",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.005",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.006",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.007",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.008",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.009",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.010",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.011",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.012",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.013",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.014",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.015",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Raised tire sidewall rib.001",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Raised tire shoulder rib.001",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Wheel inner barrel.001",
+      "vertices": 96,
+      "polygons": 50,
+      "triangles": 188
+    },
+    {
+      "name": "Orange beadlock ring.001",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Machined rim lip.001",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Beadlock hex bolt.016",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.017",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.018",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.019",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.020",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.021",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.022",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.023",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.024",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.025",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.026",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.027",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.028",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.029",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.030",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.031",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Forged rim spoke",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.001",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.002",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.003",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.004",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.005",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.006",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.007",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.008",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.009",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Hub cap",
+      "vertices": 48,
+      "polygons": 26,
+      "triangles": 92
+    },
+    {
+      "name": "Wheel nut",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.001",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.002",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.003",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.004",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Brake rotor",
+      "vertices": 96,
+      "polygons": 50,
+      "triangles": 188
+    },
+    {
+      "name": "Drilled brake dark recess",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.001",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.002",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.003",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.004",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.005",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.006",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.007",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.008",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.009",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.010",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.011",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.012",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.013",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.014",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.015",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.016",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.017",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.018",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.019",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Red brake caliper",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Tire TERRA branding",
+      "vertices": 3066,
+      "polygons": 2839,
+      "triangles": 5248
+    },
+    {
+      "name": "Tire size marking",
+      "vertices": 7812,
+      "polygons": 7218,
+      "triangles": 13356
+    },
+    {
+      "name": "Double wishbone suspension A-arm",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Double wishbone suspension A-arm.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Suspension ball joint",
+      "vertices": 114,
+      "polygons": 128,
+      "triangles": 224
+    },
+    {
+      "name": "Double wishbone suspension A-arm.002",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Double wishbone suspension A-arm.003",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Suspension ball joint.001",
+      "vertices": 114,
+      "polygons": 128,
+      "triangles": 224
+    },
+    {
+      "name": "Coilover main damper",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Chrome damper piston",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Nine-turn steel coil spring",
+      "vertices": 840,
+      "polygons": 835,
+      "triangles": 1676
+    },
+    {
+      "name": "CV half shaft",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "CV rubber bellows",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.001",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.002",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.003",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.004",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.005",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.006",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.007",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.008",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.009",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "Front steering tie rod",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "TERRA radial tire carcass.001",
+      "vertices": 800,
+      "polygons": 720,
+      "triangles": 1440
+    },
+    {
+      "name": "132 geometric chevron tread lugs.001",
+      "vertices": 1056,
+      "polygons": 792,
+      "triangles": 1584
+    },
+    {
+      "name": "Raised tire sidewall rib.002",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Raised tire shoulder rib.002",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Wheel inner barrel.002",
+      "vertices": 96,
+      "polygons": 50,
+      "triangles": 188
+    },
+    {
+      "name": "Orange beadlock ring.002",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Machined rim lip.002",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Beadlock hex bolt.032",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.033",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.034",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.035",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.036",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.037",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.038",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.039",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.040",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.041",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.042",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.043",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.044",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.045",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.046",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.047",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Raised tire sidewall rib.003",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Raised tire shoulder rib.003",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Wheel inner barrel.003",
+      "vertices": 96,
+      "polygons": 50,
+      "triangles": 188
+    },
+    {
+      "name": "Orange beadlock ring.003",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Machined rim lip.003",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Beadlock hex bolt.048",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.049",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.050",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.051",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.052",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.053",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.054",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.055",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.056",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.057",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.058",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.059",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.060",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.061",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.062",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.063",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Forged rim spoke.010",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.011",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.012",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.013",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.014",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.015",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.016",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.017",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.018",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.019",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Hub cap.001",
+      "vertices": 48,
+      "polygons": 26,
+      "triangles": 92
+    },
+    {
+      "name": "Wheel nut.005",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.006",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.007",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.008",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.009",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Brake rotor.001",
+      "vertices": 96,
+      "polygons": 50,
+      "triangles": 188
+    },
+    {
+      "name": "Drilled brake dark recess.020",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.021",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.022",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.023",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.024",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.025",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.026",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.027",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.028",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.029",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.030",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.031",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.032",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.033",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.034",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.035",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.036",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.037",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.038",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.039",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Red brake caliper.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Tire TERRA branding.001",
+      "vertices": 3066,
+      "polygons": 2839,
+      "triangles": 5248
+    },
+    {
+      "name": "Tire size marking.001",
+      "vertices": 7812,
+      "polygons": 7218,
+      "triangles": 13356
+    },
+    {
+      "name": "Double wishbone suspension A-arm.004",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Double wishbone suspension A-arm.005",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Suspension ball joint.002",
+      "vertices": 114,
+      "polygons": 128,
+      "triangles": 224
+    },
+    {
+      "name": "Double wishbone suspension A-arm.006",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Double wishbone suspension A-arm.007",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Suspension ball joint.003",
+      "vertices": 114,
+      "polygons": 128,
+      "triangles": 224
+    },
+    {
+      "name": "Coilover main damper.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Chrome damper piston.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Nine-turn steel coil spring.001",
+      "vertices": 840,
+      "polygons": 835,
+      "triangles": 1676
+    },
+    {
+      "name": "CV half shaft.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "CV rubber bellows.010",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.011",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.012",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.013",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.014",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.015",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.016",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.017",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.018",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.019",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "Front steering tie rod.001",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "TERRA radial tire carcass.002",
+      "vertices": 800,
+      "polygons": 720,
+      "triangles": 1440
+    },
+    {
+      "name": "132 geometric chevron tread lugs.002",
+      "vertices": 1056,
+      "polygons": 792,
+      "triangles": 1584
+    },
+    {
+      "name": "Raised tire sidewall rib.004",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Raised tire shoulder rib.004",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Wheel inner barrel.004",
+      "vertices": 96,
+      "polygons": 50,
+      "triangles": 188
+    },
+    {
+      "name": "Orange beadlock ring.004",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Machined rim lip.004",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Beadlock hex bolt.064",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.065",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.066",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.067",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.068",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.069",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.070",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.071",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.072",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.073",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.074",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.075",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.076",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.077",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.078",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.079",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Raised tire sidewall rib.005",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Raised tire shoulder rib.005",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Wheel inner barrel.005",
+      "vertices": 96,
+      "polygons": 50,
+      "triangles": 188
+    },
+    {
+      "name": "Orange beadlock ring.005",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Machined rim lip.005",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Beadlock hex bolt.080",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.081",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.082",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.083",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.084",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.085",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.086",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.087",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.088",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.089",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.090",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.091",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.092",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.093",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.094",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.095",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Forged rim spoke.020",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.021",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.022",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.023",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.024",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.025",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.026",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.027",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.028",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.029",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Hub cap.002",
+      "vertices": 48,
+      "polygons": 26,
+      "triangles": 92
+    },
+    {
+      "name": "Wheel nut.010",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.011",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.012",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.013",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.014",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Brake rotor.002",
+      "vertices": 96,
+      "polygons": 50,
+      "triangles": 188
+    },
+    {
+      "name": "Drilled brake dark recess.040",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.041",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.042",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.043",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.044",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.045",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.046",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.047",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.048",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.049",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.050",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.051",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.052",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.053",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.054",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.055",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.056",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.057",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.058",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.059",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Red brake caliper.002",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Tire TERRA branding.002",
+      "vertices": 3066,
+      "polygons": 2839,
+      "triangles": 5248
+    },
+    {
+      "name": "Tire size marking.002",
+      "vertices": 7812,
+      "polygons": 7218,
+      "triangles": 13356
+    },
+    {
+      "name": "Double wishbone suspension A-arm.008",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Double wishbone suspension A-arm.009",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Suspension ball joint.004",
+      "vertices": 114,
+      "polygons": 128,
+      "triangles": 224
+    },
+    {
+      "name": "Double wishbone suspension A-arm.010",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Double wishbone suspension A-arm.011",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Suspension ball joint.005",
+      "vertices": 114,
+      "polygons": 128,
+      "triangles": 224
+    },
+    {
+      "name": "Coilover main damper.002",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Chrome damper piston.002",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Nine-turn steel coil spring.002",
+      "vertices": 840,
+      "polygons": 835,
+      "triangles": 1676
+    },
+    {
+      "name": "CV half shaft.002",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "CV rubber bellows.020",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.021",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.022",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.023",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.024",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.025",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.026",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.027",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.028",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.029",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "TERRA radial tire carcass.003",
+      "vertices": 800,
+      "polygons": 720,
+      "triangles": 1440
+    },
+    {
+      "name": "132 geometric chevron tread lugs.003",
+      "vertices": 1056,
+      "polygons": 792,
+      "triangles": 1584
+    },
+    {
+      "name": "Raised tire sidewall rib.006",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Raised tire shoulder rib.006",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Wheel inner barrel.006",
+      "vertices": 96,
+      "polygons": 50,
+      "triangles": 188
+    },
+    {
+      "name": "Orange beadlock ring.006",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Machined rim lip.006",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Beadlock hex bolt.096",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.097",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.098",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.099",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.100",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.101",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.102",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.103",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.104",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.105",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.106",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.107",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.108",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.109",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.110",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.111",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Raised tire sidewall rib.007",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Raised tire shoulder rib.007",
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768
+    },
+    {
+      "name": "Wheel inner barrel.007",
+      "vertices": 96,
+      "polygons": 50,
+      "triangles": 188
+    },
+    {
+      "name": "Orange beadlock ring.007",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Machined rim lip.007",
+      "vertices": 448,
+      "polygons": 448,
+      "triangles": 896
+    },
+    {
+      "name": "Beadlock hex bolt.112",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.113",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.114",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.115",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.116",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.117",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.118",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.119",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.120",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.121",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.122",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.123",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.124",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.125",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.126",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Beadlock hex bolt.127",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Forged rim spoke.030",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.031",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.032",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.033",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.034",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.035",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.036",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.037",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.038",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Forged rim spoke.039",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Hub cap.003",
+      "vertices": 48,
+      "polygons": 26,
+      "triangles": 92
+    },
+    {
+      "name": "Wheel nut.015",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.016",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.017",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.018",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Wheel nut.019",
+      "vertices": 12,
+      "polygons": 8,
+      "triangles": 20
+    },
+    {
+      "name": "Brake rotor.003",
+      "vertices": 96,
+      "polygons": 50,
+      "triangles": 188
+    },
+    {
+      "name": "Drilled brake dark recess.060",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.061",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.062",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.063",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.064",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.065",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.066",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.067",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.068",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.069",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.070",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.071",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.072",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.073",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.074",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.075",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.076",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.077",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.078",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Drilled brake dark recess.079",
+      "vertices": 16,
+      "polygons": 10,
+      "triangles": 28
+    },
+    {
+      "name": "Red brake caliper.003",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Tire TERRA branding.003",
+      "vertices": 3066,
+      "polygons": 2839,
+      "triangles": 5248
+    },
+    {
+      "name": "Tire size marking.003",
+      "vertices": 7812,
+      "polygons": 7218,
+      "triangles": 13356
+    },
+    {
+      "name": "Double wishbone suspension A-arm.012",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Double wishbone suspension A-arm.013",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Suspension ball joint.006",
+      "vertices": 114,
+      "polygons": 128,
+      "triangles": 224
+    },
+    {
+      "name": "Double wishbone suspension A-arm.014",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Double wishbone suspension A-arm.015",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Suspension ball joint.007",
+      "vertices": 114,
+      "polygons": 128,
+      "triangles": 224
+    },
+    {
+      "name": "Coilover main damper.003",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Chrome damper piston.003",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "Nine-turn steel coil spring.003",
+      "vertices": 840,
+      "polygons": 835,
+      "triangles": 1676
+    },
+    {
+      "name": "CV half shaft.003",
+      "vertices": 24,
+      "polygons": 14,
+      "triangles": 44
+    },
+    {
+      "name": "CV rubber bellows.030",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.031",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.032",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.033",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.034",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.035",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.036",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.037",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.038",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "CV rubber bellows.039",
+      "vertices": 96,
+      "polygons": 96,
+      "triangles": 192
+    },
+    {
+      "name": "Rear chassis identification",
+      "vertices": 8470,
+      "polygons": 7825,
+      "triangles": 14480
+    },
+    {
+      "name": "Rear skid diffuser rib",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Rear skid diffuser rib.001",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Rear skid diffuser rib.002",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    },
+    {
+      "name": "Rear skid diffuser rib.003",
+      "vertices": 96,
+      "polygons": 98,
+      "triangles": 188
+    }
+  ]
+}

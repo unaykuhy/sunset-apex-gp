@@ -1,0 +1,11 @@
+{
+  "asset": "SUNSET COAST WORLD",
+  "palm_count": 55,
+  "grandstand_rows": 7,
+  "seat_count": 294,
+  "crowd": "Original static cheering spectator meshes",
+  "sky": "Local original baked equirectangular texture; disable castShadow for sky sphere in runtime",
+  "ocean": "Static real displaced wave geometry plus normal map. Runtime animation NOT IMPLEMENTED.",
+  "world_glb_contains": "Environment only. world.blend includes separate track and one buggy collection for previews.",
+  "licensing": "All geometry and image pixels generated originally in these Python scripts; built-in Blender font for lettering."
+}
