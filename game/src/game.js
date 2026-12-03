@@ -567,27 +567,31 @@ class SunsetRacer {
       const pulse = 4 + (Math.sin(performance.now() * .006) + 1) * 2;
       ctx.strokeStyle = '#ffe5ae'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(mapPoint[0], mapPoint[1], pulse, 0, Math.PI * 2); ctx.stroke();
     }
-    const rivals = this.raceCars.filter((car) => car.root.visible && !car.player).map((car) => ({
-      car,
-      x: cx + ((car.position.x - p.x) * right.x + (car.position.z - p.z) * right.z) * this.mapScale,
-      y: cy - ((car.position.x - p.x) * forward.x + (car.position.z - p.z) * forward.z) * this.mapScale,
-    }));
-    const clustered = rivals.filter((dot) => Math.hypot(dot.x - cx, dot.y - cy) < 19);
-    if (clustered.length > 1) clustered.forEach((dot, i) => {
-      const angle = -Math.PI / 2 + i / clustered.length * Math.PI * 2;
-      dot.displayX = cx + Math.cos(angle) * 21;
-      dot.displayY = cy + Math.sin(angle) * 21;
-      ctx.strokeStyle = 'rgba(250,228,199,.38)'; ctx.lineWidth = 1.4;
-      ctx.beginPath(); ctx.moveTo(dot.x, dot.y); ctx.lineTo(dot.displayX, dot.displayY); ctx.stroke();
-    });
-    for (const { car } of this.raceCars) {
-      if (!car.root.visible || car.player || car.trail.length < 2) continue;
-      ctx.strokeStyle = 'rgba(250,228,199,.62)'; ctx.lineWidth = 1.8; ctx.beginPath();
-      car.trail.forEach((v, i) => {
-        const x = cx + ((v.x - p.x) * right.x + (v.z - p.z) * right.z) * this.mapScale;
-        const y = cy - ((v.x - p.x) * forward.x + (v.z - p.z) * forward.z) * this.mapScale;
-        i ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
-      }); ctx.stroke();
+    const carsReady = Array.isArray(this.raceCars) && this.raceCars.length > 0 && this.raceCars.every((car) => car?.root && car?.meta);
+    let rivals = [];
+    if (carsReady) {
+      rivals = this.raceCars.filter((car) => car?.root?.visible && car?.meta && !car.player).map((car) => ({
+        car,
+        x: cx + ((car.position.x - p.x) * right.x + (car.position.z - p.z) * right.z) * this.mapScale,
+        y: cy - ((car.position.x - p.x) * forward.x + (car.position.z - p.z) * forward.z) * this.mapScale,
+      }));
+      const clustered = rivals.filter((dot) => Math.hypot(dot.x - cx, dot.y - cy) < 19);
+      if (clustered.length > 1) clustered.forEach((dot, i) => {
+        const angle = -Math.PI / 2 + i / clustered.length * Math.PI * 2;
+        dot.displayX = cx + Math.cos(angle) * 21;
+        dot.displayY = cy + Math.sin(angle) * 21;
+        ctx.strokeStyle = 'rgba(250,228,199,.38)'; ctx.lineWidth = 1.4;
+        ctx.beginPath(); ctx.moveTo(dot.x, dot.y); ctx.lineTo(dot.displayX, dot.displayY); ctx.stroke();
+      });
+      for (const { car } of this.raceCars) {
+        if (!car?.root?.visible || !car.meta || car.player || !Array.isArray(car.trail) || car.trail.length < 2) continue;
+        ctx.strokeStyle = 'rgba(250,228,199,.62)'; ctx.lineWidth = 1.8; ctx.beginPath();
+        car.trail.forEach((v, i) => {
+          const x = cx + ((v.x - p.x) * right.x + (v.z - p.z) * right.z) * this.mapScale;
+          const y = cy - ((v.x - p.x) * forward.x + (v.z - p.z) * forward.z) * this.mapScale;
+          i ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+        }); ctx.stroke();
+      }
     }
     ctx.fillStyle = '#ffe8c6'; ctx.shadowColor = '#ffb86b'; ctx.shadowBlur = 12; ctx.beginPath(); ctx.arc(cx, cy, 4.8, 0, Math.PI * 2); ctx.fill(); ctx.shadowBlur = 0;
     for (const dot of rivals) {
