@@ -288,7 +288,7 @@ class SunsetRacer {
     this.audio.start(); this.audio.context?.resume?.(); this.rebuildPlayerModel(); this.raceMode = mode; this.positionGrid();
     this.raceCars.forEach((c, i) => { c.root.visible = mode !== 'time-trial' || i === 0; });
     ui.menu.hidden = true; ui.pause.hidden = true; ui.results.hidden = true; ui.hud.hidden = false; ui.warning.textContent = '';
-    this.mode = 'countdown'; this.countdownTime = 3.25; this.finished = false; this.toast('GREEN LIGHT INCOMING');
+    this.mode = 'countdown'; this.countdownTime = 3.25; this.finished = false; this.toast('GREEN LIGHT INCOMING', null);
     this.updateHud(true); this.lastTime = performance.now();
   }
 
@@ -317,7 +317,7 @@ class SunsetRacer {
     this.syncCar(this.playerCar, 0); this.toast('CAR RESET · TRACK POSITION RETAINED');
   }
 
-  toast(message) { ui.toast.textContent = message; ui.toast.classList.add('show'); this.toastTimer = 1.65; }
+  toast(message, duration = 1.65) { ui.toast.textContent = message; ui.toast.classList.add('show'); this.toastTimer = duration; this.toastStartedAt = performance.now(); }
 
   updateRace(dt) {
     if (this.goTimer > 0) { this.goTimer = Math.max(0, this.goTimer - dt); if (this.goTimer === 0) ui.countdown.hidden = true; }
@@ -538,7 +538,7 @@ class SunsetRacer {
     ui.mapElevation.textContent = `ELEV ${String(Math.round(car.roadHeight)).padStart(2, '0')} M`;
     const order = this.standings(); const leader = order[0]?.progress || 0;
     ui.standings.innerHTML = order.map((c, i) => `<li class="${c.player ? 'player' : ''}"><span class="rank">${String(i + 1).padStart(2, '0')}</span><span class="driver">${c.player ? 'YOU' : c.name}</span><span class="gap">${i === 0 ? 'LEAD' : `+${Math.max(0, Math.round(leader - c.progress))}m`}</span></li>`).join('');
-    if (this.toastTimer > 0) { this.toastTimer = Math.max(0, this.toastTimer - .016); if (!this.toastTimer) ui.toast.classList.remove('show'); }
+    if (this.toastTimer > 0) { this.toastTimer = Math.max(0, this.toastTimer - (performance.now() - this.toastStartedAt) / 1000); this.toastStartedAt = performance.now(); if (!this.toastTimer) ui.toast.classList.remove('show'); }
     if (!initial && this.mode === 'race') this.updateMinimap();
   }
 
@@ -632,7 +632,7 @@ class SunsetRacer {
     else if (this.mode === 'countdown') {
       this.countdownTime -= dt;
       if (this.countdownTime > 0) { const number = Math.ceil(this.countdownTime); const text = String(clamp(number, 1, 3)); if (ui.countdown.textContent !== text) { ui.countdown.hidden = false; ui.countdown.classList.remove('go'); ui.countdown.textContent = text; } }
-      else if (this.countdownTime > -.64) { if (ui.countdown.textContent !== 'GO') { ui.countdown.hidden = false; ui.countdown.classList.add('go'); ui.countdown.textContent = 'GO'; this.goTimer = .58; this.mode = 'race'; this.raceTime = 0; this.lapStartTime = 0; this.sectorStartTime = 0; ui.status.textContent = 'Green flag. Race started.'; } }
+      else if (this.countdownTime > -.64) { if (ui.countdown.textContent !== 'GO') { ui.countdown.hidden = false; ui.countdown.classList.add('go'); ui.countdown.textContent = 'GO'; this.goTimer = .58; this.mode = 'race'; this.raceTime = 0; this.lapStartTime = 0; this.sectorStartTime = 0; this.toast('GREEN LIGHT INCOMING', 3); ui.status.textContent = 'Green flag. Race started.'; } }
       else { ui.countdown.hidden = true; }
       this.updatePickups(dt); this.updateCameraOnly(dt); this.updateHud(false);
     } else if (this.mode === 'race') { this.updateRace(dt); this.updateFeatureAndPickups(dt); }
