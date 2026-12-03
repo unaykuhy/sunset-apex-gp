@@ -280,15 +280,19 @@ for k,s in enumerate(np.arange(0,L,43)):
     i=int(s/L*N)%N;side=-1 if k%2 else 1;pos=np.array(samples[i]['position']);pos[:2]+=left[i]*side*12.2
     o=pole if k==0 else bpy.data.objects.new('Coastal track LED pole',pole.data)
     if k:C.objects.link(o);o.parent=root
-    o.location=tuple(pos);inward=-left[i]*side;o.rotation_euler[2]=math.atan2(inward[1],inward[0])-math.pi/2
+    
+    if bridges[i]:
+        pos[:2]=xy[i]+left[i]*side*7.55;pos[2]=zz[i]+side*7.55*math.tan(banks[i])
+    else:pos[2]=ground_info(float(pos[0]),float(pos[1]))[0]-.02
+    o.location=tuple(pos);o['road_sample']=i;inward=-left[i]*side;o.rotation_euler[2]=math.atan2(inward[1],inward[0])-math.pi/2
 bpy.data.collections.remove(LP)
 # Sunset sky is a local equirectangular image on a non-shadowing sphere.
 w,h=1536,768;u=np.linspace(-math.pi,math.pi,w);v=np.linspace(-math.pi/2,math.pi/2,h);az,el=np.meshgrid(u,v);warm=np.exp(-((np.angle(np.exp(1j*(az-.12))))/1.20)**2);up=np.clip(el/(math.pi/2),0,1)
-zen=np.array([.085,.055,.19]);hor=np.zeros((h,w,3));hor[:,:,0]=.52+.40*warm;hor[:,:,1]=.19+.20*warm;hor[:,:,2]=.31-.15*warm
-blend=np.clip(up*1.8,0,1)**.6;rgb=hor*(1-blend[:,:,None])+zen*blend[:,:,None]
+zen=np.array([.11,.055,.32]);hor=np.zeros((h,w,3));hor[:,:,0]=.52+.40*warm;hor[:,:,1]=.19+.20*warm;hor[:,:,2]=.31-.15*warm
+blend=np.clip(up*6,0,1)**.7;rgb=hor*(1-blend[:,:,None])+zen*blend[:,:,None]
 cloud=.038*np.sin(az*13+el*31+2*np.sin(az*4))*np.sin(el*77+az*7)*np.exp(-((el-.17)/.22)**2);rgb+=cloud[:,:,None]*np.array([1,.52,.32]);rgba=np.concatenate([np.clip(rgb,0,1),np.ones((h,w,1))],axis=-1).astype('float32')
 skyim=bpy.data.images.new('Original orange violet sunset sky',width=w,height=h,alpha=False);skyim.pixels.foreach_set(rgba.ravel());skyim.filepath_raw=str(ROOT/'textures'/'sunset-sky.png');skyim.file_format='PNG';skyim.save();skyim.pack()
-skym=mat('Sunset sky / original image',(.5,.2,.3),0,1,.7);nd=skym.node_tree.nodes;lk=skym.node_tree.links;p=nd['Principled BSDF'];tx=nd.new('ShaderNodeTexImage');tx.image=skyim;lk.new(tx.outputs['Color'],p.inputs['Base Color']);lk.new(tx.outputs['Color'],p.inputs['Emission Color'])
+skym=mat('Sunset sky / original image',(.5,.2,.3),0,1,.7);nd=skym.node_tree.nodes;lk=skym.node_tree.links;p=nd['Principled BSDF'];tx=nd.new('ShaderNodeTexImage');tx.image=skyim;p.inputs['Base Color'].default_value=(0,0,0,1);lk.new(tx.outputs['Color'],p.inputs['Emission Color']);p.inputs['Emission Strength'].default_value=.95
 sky=uv_sphere('Sky sphere / inward visible / disable runtime shadows',(0,0,0),(1500,1500,1500),skym,C,root,64,32);sky.visible_shadow=False
 # Make UV orientation explicit: sun halo points east, matching chase camera direction.
 sunmat=mat('Setting sun disc',(1,.32,.04),0,1,12)

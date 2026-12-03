@@ -35,9 +35,17 @@ def verify_glb(path):
             primitive_count+=1;assert p.get('mode',4)==4,'unexpected non-triangle primitive'
             pa=p['attributes']['POSITION'];pos_access.add(pa);count=acc[p['indices']]['count'] if 'indices' in p else acc[pa]['count'];assert count%3==0,'triangle index count';tris+=count//3
         meshtris.append(tris)
-    nodes=doc.get('nodes',[]);inst_tris=sum(meshtris[n['mesh']] for n in nodes if 'mesh' in n)
+    nodes=doc.get('nodes',[])
+    def instances(node):
+        ext=node.get('extensions',{}).get('EXT_mesh_gpu_instancing',{})
+        attrs=ext.get('attributes',{})
+        if not attrs:return 1
+        counts=[acc[i]['count'] for i in attrs.values()];assert len(set(counts))==1 and counts[0]>1,'instance accessor count';return counts[0]
+    inst_tris=sum(meshtris[n['mesh']]*instances(n) for n in nodes if 'mesh' in n)
+    inst_count=sum(instances(n) for n in nodes if 'mesh' in n)
+    all_primitives=sum(len(doc['meshes'][n['mesh']]['primitives']) for n in nodes if 'mesh' in n)
     pos_count=sum(acc[i]['count'] for i in pos_access)
-    result={'file':path.name,'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'glb_header_and_buffer_bounds':'PASS','all_accessor_floats_finite':'PASS','all_images_embedded':'PASS','mesh_definitions':len(meshtris),'mesh_nodes':sum('mesh' in n for n in nodes),'material_primitives_per_mesh_definition':primitive_count,'position_vertices_unique_accessors':pos_count,'triangles_mesh_definitions':sum(meshtris),'triangles_all_nodes':inst_tris,'materials':len(doc.get('materials',[])),'embedded_images':len(doc.get('images',[])),'root_nodes':[nodes[i].get('name','') for s in doc.get('scenes',[]) for i in s.get('nodes',[])]}
+    result={'file':path.name,'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'glb_header_and_buffer_bounds':'PASS','all_accessor_floats_finite':'PASS','all_images_embedded':'PASS','mesh_definitions':len(meshtris),'mesh_nodes':sum('mesh' in n for n in nodes),'geometric_mesh_instances':inst_count,'gpu_instance_batches':sum('EXT_mesh_gpu_instancing' in n.get('extensions',{}) for n in nodes),'material_primitive_batches_all_nodes':all_primitives,'material_primitives_per_mesh_definition':primitive_count,'position_vertices_unique_accessors':pos_count,'triangles_mesh_definitions':sum(meshtris),'triangles_all_nodes':inst_tris,'materials':len(doc.get('materials',[])),'embedded_images':len(doc.get('images',[])),'root_nodes':[nodes[i].get('name','') for s in doc.get('scenes',[]) for i in s.get('nodes',[])]}
     if path.name.startswith('buggy'):
         wheels=[n for n in nodes if n.get('name','').startswith('WHEEL_') and 'radius_m' in n.get('extras',{})]
         assert len(wheels)==4,('wheel pivot count',len(wheels));result['four_wheel_pivots']='PASS';result['wheel_pivots']=[{'name':n['name'],'translation':n.get('translation',[0,0,0])} for n in wheels]
@@ -67,7 +75,19 @@ def main():
         except Exception as e:report['failures'].append({'file':p.name,'error':repr(e)})
     try:report['track_geometry']=verify_track()
     except Exception as e:report['failures'].append({'file':'track-centerline.json','error':repr(e)})
-    expected=json.loads((ROOT.parent/'.makefun'/'freshness.json').read_text());assert expected['round']==34489681 and expected['signature']=='a32a455b8cf6ef0ad7ee1bc6afa63e192a67ce62b5ccd2aea527c7907075447c6691d39b86a3b9ab186414702b8230d7';report['freshness_anchor_preserved']='PASS'
+    byname={a['file']:a for a in report['assets']}
+    if 'world-instanced.glb' in byname and 'world.glb' in byname:
+        assert byname['world-instanced.glb']['triangles_all_nodes']==byname['world.glb']['triangles_all_nodes'],'GPU instance geometry mismatch'
+        assert byname['world-instanced.glb']['materials']==byname['world.glb']['materials'],'GPU instance material mismatch'
+        report['gpu_instancing_preserves_world_triangle_and_material_counts']='PASS'
+    if 'track-instanced.glb' in byname and 'track.glb' in byname:
+        assert byname['track-instanced.glb']['triangles_all_nodes']==byname['track.glb']['triangles_all_nodes'],'GPU track geometry mismatch'
+        assert byname['track-instanced.glb']['materials']==byname['track.glb']['materials'],'GPU track material mismatch'
+        report['gpu_instancing_preserves_track_triangle_and_material_counts']='PASS'
+    for stem in ['buggy','track','world']:
+        stats=json.loads((ROOT/(stem+'-stats.json')).read_text())
+        assert byname[stem+'.glb']['triangles_all_nodes']==stats['triangles_evaluated_instances'],stem+' source/export triangle mismatch'
+    expected=json.loads((ROOT.parent/'.makefun'/'freshness.json').read_text());assert expected['round']==34489681 and expected['signature']=='a32a455b8cf6ef0ad7ee1bc6afa63e192a67ce62b5ccd2aea527c7907075447c6691d39b86a3b9ab186414702b8230d7';assert expected=={'scheme':'drand-quicknet','chain':'52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971','round':34489681,'signature':'a32a455b8cf6ef0ad7ee1bc6afa63e192a67ce62b5ccd2aea527c7907075447c6691d39b86a3b9ab186414702b8230d7','wallet':'Djtejp9RftVHCK36SGPzAzKR6GQ6STeMyBsi4xHunpj9'};report['freshness_anchor_preserved']='PASS';report['freshness_sha256']=hashlib.sha256((ROOT.parent/'.makefun'/'freshness.json').read_bytes()).hexdigest()
     (ROOT/'asset-verification.json').write_text(json.dumps(report,indent=2))
     print(json.dumps({'assets':[{k:v for k,v in d.items() if k in ['file','bytes','mesh_nodes','triangles_all_nodes','material_primitives_per_mesh_definition']} for d in report['assets']],'failures':report['failures'],'track_geometry':report.get('track_geometry')},indent=2))
     if report['failures']:raise SystemExit(1)

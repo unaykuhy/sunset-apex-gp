@@ -2,42 +2,42 @@
   "assets": [
     {
       "file": "buggy-balanced-lod1.glb",
-      "bytes": 2625868,
+      "bytes": 2625992,
       "mesh_nodes": 5,
       "material_primitives_per_mesh_definition": 45,
-      "triangles_all_nodes": 83936
+      "triangles_all_nodes": 83935
     },
     {
       "file": "buggy-balanced.glb",
-      "bytes": 5389464,
+      "bytes": 5389656,
       "mesh_nodes": 5,
       "material_primitives_per_mesh_definition": 45,
       "triangles_all_nodes": 204732
     },
     {
       "file": "buggy-drift-lod1.glb",
-      "bytes": 2625864,
+      "bytes": 2625988,
       "mesh_nodes": 5,
       "material_primitives_per_mesh_definition": 45,
-      "triangles_all_nodes": 83936
+      "triangles_all_nodes": 83935
     },
     {
       "file": "buggy-drift.glb",
-      "bytes": 5389460,
+      "bytes": 5389652,
       "mesh_nodes": 5,
       "material_primitives_per_mesh_definition": 45,
       "triangles_all_nodes": 204732
     },
     {
       "file": "buggy-lod1.glb",
-      "bytes": 2625864,
+      "bytes": 2625988,
       "mesh_nodes": 5,
       "material_primitives_per_mesh_definition": 45,
-      "triangles_all_nodes": 83936
+      "triangles_all_nodes": 83935
     },
     {
       "file": "buggy.glb",
-      "bytes": 5389460,
+      "bytes": 5389652,
       "mesh_nodes": 5,
       "material_primitives_per_mesh_definition": 45,
       "triangles_all_nodes": 204732
@@ -50,18 +50,32 @@
       "triangles_all_nodes": 1200
     },
     {
+      "file": "track-instanced.glb",
+      "bytes": 11629556,
+      "mesh_nodes": 321,
+      "material_primitives_per_mesh_definition": 323,
+      "triangles_all_nodes": 227778
+    },
+    {
       "file": "track.glb",
-      "bytes": 10747448,
-      "mesh_nodes": 738,
-      "material_primitives_per_mesh_definition": 322,
-      "triangles_all_nodes": 226966
+      "bytes": 11688260,
+      "mesh_nodes": 739,
+      "material_primitives_per_mesh_definition": 323,
+      "triangles_all_nodes": 227778
+    },
+    {
+      "file": "world-instanced.glb",
+      "bytes": 9810308,
+      "mesh_nodes": 356,
+      "material_primitives_per_mesh_definition": 385,
+      "triangles_all_nodes": 1065680
     },
     {
       "file": "world.glb",
-      "bytes": 9991316,
-      "mesh_nodes": 988,
+      "bytes": 9966188,
+      "mesh_nodes": 991,
       "material_primitives_per_mesh_definition": 385,
-      "triangles_all_nodes": 993752
+      "triangles_all_nodes": 1065680
     }
   ],
   "failures": [],

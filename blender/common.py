@@ -192,31 +192,63 @@ def render(name,x=1280,y=800,samples=24):
     print('RENDER_SAVED',name,round(time.time()-t,2),flush=True)
 
 def image_materials():
-    """Locally generated original asphalt and sand maps, portable to GLB."""
-    rng=np.random.default_rng(707);n=1024
-    gray=np.clip(.18+rng.normal(0,.024,(n,n)),.08,.32)
-    # Aggregate, repair asphalt and branching sealed/unsealed fissures.
-    for k in range(24):
-        x,y=rng.integers(0,n,2);w,h=rng.integers(40,230,2)
-        xx,yy=np.meshgrid(np.arange(max(0,x-w//2),min(n,x+w//2)),np.arange(max(0,y-h//2),min(n,y+h//2)))
-        if xx.size:gray[yy,xx]*=rng.uniform(.62,.83)
-    for k in range(38):
-        x,y=rng.uniform(0,n,2)
-        for j in range(rng.integers(3,10)):
-            nx=x+rng.uniform(-65,65);ny=y+rng.uniform(12,85)
-            count=int(max(abs(nx-x),abs(ny-y)))+2
-            ix=np.clip(np.linspace(x,nx,count).astype(int),0,n-1);iy=np.clip(np.linspace(y,ny,count).astype(int),0,n-1)
-            gray[iy,ix]=.035
-            gray[iy,np.clip(ix+1,0,n-1)]=.055
+    """Original baked 14-metre asphalt tile: irregular repairs, branches, aggregate."""
+    rng=np.random.default_rng(707);n=1024;yy,xx=np.mgrid[:n,:n]
+    gray=np.clip(.185+rng.normal(0,.021,(n,n))+.006*np.sin(xx*.031)*np.sin(yy*.027),.08,.31)
+    rough=np.clip(.88+rng.normal(0,.025,(n,n)),.73,.97)
+    # Two irregular feathered repairs, rather than a dense repeated rectangular quilt.
+    for cx,cy,rx,ry in [(270,350,95,150),(760,840,130,62)]:
+        a=np.arctan2((yy-cy)/ry,(xx-cx)/rx)
+        edge=np.sqrt(((xx-cx)/rx)**2+((yy-cy)/ry)**2)-(1+.10*np.sin(a*7)+.055*np.sin(a*13))
+        mask=np.clip(-edge*30,0,1);gray*=1-mask*.19;rough-=mask*.09
+    def line(x,y,nx,ny,value,width=1):
+        count=int(max(abs(nx-x),abs(ny-y)))+2
+        ix=np.linspace(x,nx,count).astype(int);iy=np.linspace(y,ny,count).astype(int)
+        good=(ix>=0)&(ix<n)&(iy>=0)&(iy<n);ix=ix[good];iy=iy[good]
+        for offset in range(-width,width+1):gray[iy,np.clip(ix+offset,0,n-1)]=value+rng.uniform(0,.006)
+    for k in range(13):
+        x,y=rng.uniform(80,n-80,2);heading=rng.uniform(0,math.tau)
+        for j in range(int(rng.integers(3,8))):
+            heading+=rng.uniform(-.8,.8);length=rng.uniform(13,58);nx=x+math.cos(heading)*length;ny=y+math.sin(heading)*length
+            line(x,y,nx,ny,.085,1);line(x,y,nx,ny,.034,0)
+            if j%3==1:line(nx,ny,nx+math.cos(heading+1)*30,ny+math.sin(heading+1)*30,.045,0)
             x,y=nx,ny
-    rgb=np.stack((gray*.90,gray*.95,gray*1.04,np.ones_like(gray)),axis=-1).astype('float32')
+    rgb=np.stack((gray*.94,gray*.98,gray*1.035,np.ones_like(gray)),axis=-1).astype('float32')
     image=bpy.data.images.new('Original cracked asphalt • 1K',width=n,height=n,alpha=False)
     image.pixels.foreach_set(rgb.ravel());image.filepath_raw=str(ROOT/'textures'/'asphalt-basecolor.png');image.file_format='PNG';image.save();image.pack()
-    dy,dx=np.gradient(gray)
-    normal=np.stack((-dx*4,-dy*4,np.ones_like(dx)),axis=-1);normal/=np.linalg.norm(normal,axis=-1,keepdims=True)
+    dy,dx=np.gradient(gray);normal=np.stack((-dx*3,-dy*3,np.ones_like(dx)),axis=-1);normal/=np.linalg.norm(normal,axis=-1,keepdims=True)
     rgba=np.concatenate((normal*.5+.5,np.ones((n,n,1))),axis=-1).astype('float32')
     ni=bpy.data.images.new('Asphalt aggregate tangent normal • 1K',width=n,height=n,alpha=False);ni.colorspace_settings.name='Non-Color';ni.pixels.foreach_set(rgba.ravel());ni.filepath_raw=str(ROOT/'textures'/'asphalt-normal.png');ni.file_format='PNG';ni.save();ni.pack()
-    m=mat('ASPHALT | cracked, patched aggregate',(.15,.16,.18),0,.92);nd=m.node_tree.nodes;lk=m.node_tree.links;p=nd['Principled BSDF']
+    rgba[:,:,0]=1;rgba[:,:,1]=rough;rgba[:,:,2]=0;rgba[:,:,3]=1
+    ri=bpy.data.images.new('Asphalt packed occlusion roughness metallic • 1K',width=n,height=n,alpha=False);ri.colorspace_settings.name='Non-Color';ri.pixels.foreach_set(rgba.ravel());ri.filepath_raw=str(ROOT/'textures'/'asphalt-orm.png');ri.file_format='PNG';ri.save();ri.pack()
+    m=mat('ASPHALT | cracked, patched aggregate',(.15,.16,.18),0,.9);nd=m.node_tree.nodes;lk=m.node_tree.links;p=nd['Principled BSDF']
     tx=nd.new('ShaderNodeTexImage');tx.image=image;tx.extension='REPEAT';lk.new(tx.outputs['Color'],p.inputs['Base Color'])
-    nt=nd.new('ShaderNodeTexImage');nt.image=ni;nt.extension='REPEAT';nm=nd.new('ShaderNodeNormalMap');nm.inputs['Strength'].default_value=.45;lk.new(nt.outputs['Color'],nm.inputs['Color']);lk.new(nm.outputs['Normal'],p.inputs['Normal'])
+    nt=nd.new('ShaderNodeTexImage');nt.image=ni;nt.extension='REPEAT';nm=nd.new('ShaderNodeNormalMap');nm.inputs['Strength'].default_value=.48;lk.new(nt.outputs['Color'],nm.inputs['Color']);lk.new(nm.outputs['Normal'],p.inputs['Normal'])
+    rt=nd.new('ShaderNodeTexImage');rt.image=ri;sp=nd.new('ShaderNodeSeparateColor');lk.new(rt.outputs['Color'],sp.inputs['Color']);lk.new(sp.outputs['Green'],p.inputs['Roughness']);lk.new(sp.outputs['Blue'],p.inputs['Metallic'])
     return m
+
+def add_full_width_bridge_deck(samples,col,root):
+    """Reinforced full-width slab supports both parapets and lamp footings."""
+    name='BRIDGE_FULL_WIDTH_REINFORCED_DECK'
+    existing=bpy.data.objects.get(name)
+    if existing:return existing
+    ids=[i for i,s in enumerate(samples) if s['bridge']]
+    if len(ids)<2:raise RuntimeError('No bridge span in centerline metadata')
+    material=bpy.data.materials.get('Bridge deck / salt weathered concrete') or mat('Bridge deck / salt weathered concrete',(.39,.38,.35),0,.9)
+    v=[];f=[]
+    for i in ids:
+        s=samples[i];p=Vector(s['position']);d=s['tangent'];left=Vector((-d[1],d[0],0));p.z-=.035
+        for off,h in [(-9.25,-.15),(9.25,-.15),(9.25,-.80),(-9.25,-.80)]:
+            q=p+left*off;q.z+=off*math.tan(s['bank_rad'])+h;v.append(tuple(q))
+    for k in range(len(ids)-1):
+        for j in range(4):f.append((k*4+j,(k+1)*4+j,(k+1)*4+(j+1)%4,k*4+(j+1)%4))
+    f.extend([(3,2,1,0),tuple((len(ids)-1)*4+j for j in range(4))])
+    o=mesh(name,v,f,col,material,root)
+    o['width_m']=18.5;o['slab_depth_m']=.65;o['purpose']='Actual concrete shoulders supporting bridge parapets and light poles'
+    for post in list(col.all_objects):
+        if not post.name.startswith('Guardrail post') or post.get('bridge_foundation_extended'):continue
+        p=post.location;idx=min(ids,key=lambda i:(samples[i]['position'][0]-p.x)**2+(samples[i]['position'][1]-p.y)**2)
+        if (samples[idx]['position'][0]-p.x)**2+(samples[idx]['position'][1]-p.y)**2<11**2:
+            post.scale.z*=1.125;post.location.z-=.075;post['bridge_foundation_extended']=True
+    root['bridge_full_width_deck_m']=18.5
+    return o

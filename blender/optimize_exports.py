@@ -23,8 +23,9 @@ def export(stem,col):
 def optimize(stem,colname):
     bpy.ops.wm.open_mainfile(filepath=str(ROOT/(stem+'.blend')))
     col=bpy.data.collections[colname]
-    select([o for o in col.all_objects if o.type=='MESH'])
-    bpy.ops.object.convert(target='MESH')
+    modified=[o for o in col.all_objects if o.type=='MESH' and len(o.modifiers)>0]
+    if modified:
+        select(modified);bpy.ops.object.convert(target='MESH')
     before=counts(col);groups={}
     for o in list(col.all_objects):
         if o.type!='MESH':continue

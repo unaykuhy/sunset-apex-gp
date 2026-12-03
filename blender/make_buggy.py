@@ -210,7 +210,7 @@ for y,label in [(1.38,'F'),(-1.42,'R')]:
             for t in range(5):ring('CV rubber bellows',(s*(x+t*.021),y,.64),.055,.013,rubber,C,root,'X',16,6)
         if label=='F':rod('Front steering tie rod',(s*.48,y-.23,.67),(s*1.05,y-.12,.69),.014,chrome,C,root)
 # Small technical data plate and rear diffuser bars.
-text3d('Rear chassis identification','SUNSET / APEX GP',(0,-1.81,.84),.072,accent,C,root,(math.pi/2,0,math.pi),.0005)
+text3d('Rear chassis identification','SUNSET / APEX GP',(0,-1.81,.84),.072,accent,C,root,(math.pi/2,0,0),.0005)
 for x in [-.45,-.15,.15,.45]:box('Rear skid diffuser rib',(x,-1.52,.47),(.025,.5,.10),black,C,root,.005)
 
 # Studio only: not part of selected asset export.

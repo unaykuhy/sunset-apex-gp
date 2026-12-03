@@ -65,10 +65,11 @@ for i in range(N):
     j=(i+1)%N
     for k in range(4):
         faces.append((i*5+k,j*5+k,j*5+k+1,i*5+k+1))
-        u0=k*H/2/7;u1=(k+1)*H/2/7;v0=ss[i]/7;v1=(ss[i]+L/N)/7
+        u0=k*H/2/14;u1=(k+1)*H/2/14;v0=ss[i]/14;v1=(ss[i]+L/N)/14
         uv.append([(u0,v0),(u0,v1),(u1,v1),(u1,v0)])
 road=mesh('ROAD_SURFACE__3D_ASPHALT__COLLIDABLE',verts,faces,C,asphalt,root,True,uv)
 road['collision']='Use this actual banked surface, not a flat plane'
+road['asphalt_uv_tile_m']=14
 # A slab has topological thickness; bridge and ordinary foundation share the same seam.
 for side in [-1,1]:
     verts=[];faces=[]
@@ -82,8 +83,8 @@ def ribbon(name,o0,o1,dz,material,mask=None):
         if mask is not None and not mask[i]:continue
         j=(i+1)%N;k=len(v);v.extend([pt(i,o0,dz),pt(j,o0,dz),pt(j,o1,dz),pt(i,o1,dz)]);f.append((k,k+1,k+2,k+3))
     return mesh(name,v,f,C,material,root)
-for side in [-1,1]:ribbon('Continuous edge line',side*(H-.46),side*(H-.31),.012,white)
-ribbon('Broken lane guide',-.065,.065,.013,white,(ss%13)<5)
+for side in [-1,1]:ribbon('Continuous edge line',side*(H-.46),side*(H-.31),.0015,white)
+ribbon('Broken lane guide',-.065,.065,.0015,white,(ss%13)<5)
 # Kerbs only near corner arcs. Alternating triangles have genuine raised geometry.
 corner_mask=np.zeros(N,dtype=bool)
 for i,idx in enumerate(turn_indices):
@@ -132,15 +133,15 @@ for a in range(16):
     for b in range(4):
         si=int((start_s+b*.7)/L*N)%N;sj=int((start_s+(b+1)*.7)/L*N)%N
         o0=-H+2*H*a/16;o1=-H+2*H*(a+1)/16
-        mesh('Start finish checker', [pt(si,o0,.027),pt(sj,o0,.027),pt(sj,o1,.027),pt(si,o1,.027)],[(0,1,2,3)],C,white if (a+b)%2==0 else black,root)
+        mesh('Start finish checker', [pt(si,o0,.0018),pt(sj,o0,.0018),pt(sj,o1,.0018),pt(si,o1,.0018)],[(0,1,2,3)],C,white if (a+b)%2==0 else black,root)
 for row in range(4):
     for lane in [-1,1]:
         ii=int((start_s-11-row*8)/L*N)%N;offset=lane*3.2
         for a,b in [(offset-1.1,offset+1.1)]:
-            mesh('Grid transverse paint',[pt(ii,a,.022),pt((ii+1)%N,a,.022),pt((ii+1)%N,b,.022),pt(ii,b,.022)],[(0,1,2,3)],C,white,root)
+            mesh('Grid transverse paint',[pt(ii,a,.0018),pt((ii+1)%N,a,.0018),pt((ii+1)%N,b,.0018),pt(ii,b,.0018)],[(0,1,2,3)],C,white,root)
         for off in [offset-1.1,offset+1.1]:
             jj=int((ss[ii]+2.8)/L*N)%N
-            mesh('Grid box edge',[pt(ii,off-.05,.022),pt(jj,off-.05,.022),pt(jj,off+.05,.022),pt(ii,off+.05,.022)],[(0,1,2,3)],C,white,root)
+            mesh('Grid box edge',[pt(ii,off-.05,.0018),pt(jj,off-.05,.0018),pt(jj,off+.05,.0018),pt(ii,off+.05,.0018)],[(0,1,2,3)],C,white,root)
 # Overhead gantry with legible native mesh lettering facing approaching racers.
 def road_rotation(i):
     d=Vector((float(tangent[i,0]),float(tangent[i,1]),0));r=Vector((float(-left[i,0]),float(-left[i,1]),0));up=Vector((0,0,1));n=-d
@@ -177,6 +178,7 @@ for label,t in features:
 checkpoint_count=48
 meta={'name':'SUNSET COAST CIRCUIT','units':'meters','coordinate_system':'Blender Z-up, +Y world axis; GLB converts Y up','length_m':round(L,3),'road_width_m':2*H,'turn_count':12,'start_finish_s_m':start_s,'sample_spacing_m':L/N,'height_min_m':float(z.min()),'height_max_m':float(z.max()),'max_bank_deg':float(np.max(abs(bank))*180/math.pi),'features':[{'name':label,'s_m':float((t%1)*L)} for label,t in features], 'turns':[{'number':k+1,'name':names[k],'sample':idx,'s_m':float(ss[idx]),'radius_m':float(fillets[k][3]),'turn_angle_deg':float(fillets[k][4]*180/math.pi)} for k,idx in enumerate(turn_indices)],'samples':[{'i':i,'s':float(ss[i]),'position':list(pt(i)),'tangent':[float(tangent[i,0]),float(tangent[i,1]),float((z[(i+1)%N]-z[i-1])/(2*L/N))],'bank_rad':float(bank[i]),'half_width':H,'bridge':bool(bridge_mask[i])} for i in range(N)],'checkpoints':[{'id':k,'sample':int((start_i+k*N/checkpoint_count)%N),'s_m':float((start_s+k*L/checkpoint_count)%L),'half_width_m':H+1.2} for k in range(checkpoint_count)],'sector_start_checkpoints':[0,16,32],'implementation_status':'Only geometry and metadata. AI, lap/sector logic, wrong way and anti-cut are NOT IMPLEMENTED in this asset-only session.'}
 (ROOT/'track-centerline.json').write_text(json.dumps(meta,indent=2))
+add_full_width_bridge_deck(meta['samples'],C,root)
 root['length_m']=L;root['height_min_m']=float(z.min());root['height_max_m']=float(z.max())
 # A light, separate collision surface export, with original road camber retained.
 CC=collection('COLLISION_REFERENCE__NOT_IN_VISUAL_GLB')
@@ -196,6 +198,8 @@ blue=mat('Preview sea',(.025,.10,.145),.15,.43)
 box('Preview sea stage',(0,0,-3),(1600,1600,.3),blue,PRE,radius=0)
 sun();area('Sky fill',(-120,80,170),(0,0,0),180000,(.50,.57,1),250)
 camera('Circuit top view',(-5,-12,700),(-5,-4,0),ortho=520)
+for paint_obj in C.all_objects:
+    if paint_obj.name.startswith(('Continuous edge line','Broken lane guide','Start finish checker','Grid transverse paint','Grid box edge')):paint_obj['paint_thickness_corrected']=True
 save_export('track',C)
 if '--no-render' not in sys.argv:
     render('track-top.png',1280,1100,16)

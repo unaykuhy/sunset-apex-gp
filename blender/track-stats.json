@@ -1,10 +1,10 @@
 {
   "model": "track",
-  "vertices_evaluated_instances": 145376,
-  "polygons_evaluated_instances": 119653,
-  "triangles_evaluated_instances": 226966,
-  "mesh_objects": 738,
-  "unique_source_meshes": 318,
+  "vertices_evaluated_instances": 145784,
+  "polygons_evaluated_instances": 120059,
+  "triangles_evaluated_instances": 227778,
+  "mesh_objects": 739,
+  "unique_source_meshes": 319,
   "objects": [
     {
       "name": "ROAD_SURFACE__3D_ASPHALT__COLLIDABLE",
@@ -4433,6 +4433,12 @@
       "vertices": 4004,
       "polygons": 3678,
       "triangles": 6824
+    },
+    {
+      "name": "BRIDGE_FULL_WIDTH_REINFORCED_DECK",
+      "vertices": 408,
+      "polygons": 406,
+      "triangles": 812
     }
   ]
 }

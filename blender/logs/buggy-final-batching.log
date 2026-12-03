@@ -1,0 +1,84 @@
+INFO Draco mesh compression is available, use library at /home/hatch/workspace/tools/blender/blender-4.5.0-linux-x64/4.5/scripts/addons_core/io_scene_gltf2/libextern_draco.so
+13:13:16 | INFO: Starting glTF 2.0 export
+13:13:16 | INFO: Extracting primitive: Cube
+13:13:16 | INFO: Primitives created: 13
+13:13:16 | INFO: Extracting primitive: TERRA radial tire carcass
+13:13:17 | INFO: Primitives created: 8
+13:13:17 | INFO: Extracting primitive: TERRA radial tire carcass.001
+13:13:17 | INFO: Primitives created: 8
+13:13:17 | INFO: Extracting primitive: TERRA radial tire carcass.002
+13:13:17 | INFO: Primitives created: 8
+13:13:17 | INFO: Extracting primitive: TERRA radial tire carcass.003
+13:13:17 | INFO: Primitives created: 8
+13:13:17 | INFO: Finished glTF 2.0 export in 0.42427611351013184 s
+
+13:13:17 | INFO: Starting glTF 2.0 export
+13:13:17 | INFO: Extracting primitive: Cube
+13:13:17 | INFO: Primitives created: 13
+13:13:17 | INFO: Extracting primitive: TERRA radial tire carcass
+13:13:17 | INFO: Primitives created: 8
+13:13:17 | INFO: Extracting primitive: TERRA radial tire carcass.001
+13:13:17 | INFO: Primitives created: 8
+13:13:17 | INFO: Extracting primitive: TERRA radial tire carcass.002
+13:13:17 | INFO: Primitives created: 8
+13:13:17 | INFO: Extracting primitive: TERRA radial tire carcass.003
+13:13:17 | INFO: Primitives created: 8
+13:13:17 | INFO: Finished glTF 2.0 export in 0.30107975006103516 s
+
+13:13:17 | INFO: Starting glTF 2.0 export
+13:13:17 | INFO: Extracting primitive: Cube
+13:13:17 | INFO: Primitives created: 13
+13:13:17 | INFO: Extracting primitive: TERRA radial tire carcass
+13:13:17 | INFO: Primitives created: 8
+13:13:17 | INFO: Extracting primitive: TERRA radial tire carcass.001
+13:13:17 | INFO: Primitives created: 8
+13:13:17 | INFO: Extracting primitive: TERRA radial tire carcass.002
+13:13:17 | INFO: Primitives created: 8
+13:13:17 | INFO: Extracting primitive: TERRA radial tire carcass.003
+13:13:17 | INFO: Primitives created: 8
+13:13:17 | INFO: Finished glTF 2.0 export in 0.2615656852722168 s
+
+13:13:19 | INFO: Starting glTF 2.0 export
+13:13:19 | INFO: Extracting primitive: Cube
+13:13:19 | INFO: Primitives created: 13
+13:13:19 | INFO: Extracting primitive: TERRA radial tire carcass
+13:13:19 | INFO: Primitives created: 8
+13:13:19 | INFO: Extracting primitive: TERRA radial tire carcass.001
+13:13:19 | INFO: Primitives created: 8
+13:13:20 | INFO: Extracting primitive: TERRA radial tire carcass.002
+13:13:20 | INFO: Primitives created: 8
+13:13:20 | INFO: Extracting primitive: TERRA radial tire carcass.003
+13:13:20 | INFO: Primitives created: 8
+13:13:20 | INFO: Finished glTF 2.0 export in 0.15372204780578613 s
+
+13:13:20 | INFO: Starting glTF 2.0 export
+13:13:20 | INFO: Extracting primitive: Cube
+13:13:20 | INFO: Primitives created: 13
+13:13:20 | INFO: Extracting primitive: TERRA radial tire carcass
+13:13:20 | INFO: Primitives created: 8
+13:13:20 | INFO: Extracting primitive: TERRA radial tire carcass.001
+13:13:20 | INFO: Primitives created: 8
+13:13:20 | INFO: Extracting primitive: TERRA radial tire carcass.002
+13:13:20 | INFO: Primitives created: 8
+13:13:20 | INFO: Extracting primitive: TERRA radial tire carcass.003
+13:13:20 | INFO: Primitives created: 8
+13:13:20 | INFO: Finished glTF 2.0 export in 0.13324642181396484 s
+
+13:13:20 | INFO: Starting glTF 2.0 export
+13:13:20 | INFO: Extracting primitive: Cube
+13:13:20 | INFO: Primitives created: 13
+13:13:20 | INFO: Extracting primitive: TERRA radial tire carcass
+13:13:20 | INFO: Primitives created: 8
+13:13:20 | INFO: Extracting primitive: TERRA radial tire carcass.001
+13:13:20 | INFO: Primitives created: 8
+13:13:20 | INFO: Extracting primitive: TERRA radial tire carcass.002
+13:13:20 | INFO: Primitives created: 8
+13:13:20 | INFO: Extracting primitive: TERRA radial tire carcass.003
+13:13:20 | INFO: Primitives created: 8
+13:13:20 | INFO: Finished glTF 2.0 export in 0.15808582305908203 s
+
+OPTIMIZATION_COMPLETE buggy {"operation": "Lossless evaluated-mesh batching. Editable original blend retained.", "before": {"vertices": 114964, "triangles": 204732, "mesh_objects": 607}, "after": {"vertices": 114964, "triangles": 204732, "mesh_objects": 5}, "geometry_triangle_count_unchanged": true, "lod1": {"vertices": 49165, "triangles": 83935, "mesh_objects": 5}}
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:28)
+Read blend: "/tmp/sunset-apex-gp/blender/buggy.blend"
+
+Blender quit

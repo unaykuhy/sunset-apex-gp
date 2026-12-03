@@ -1,9 +1,9 @@
 {
   "model": "world",
-  "vertices_evaluated_instances": 591338,
-  "polygons_evaluated_instances": 540671,
-  "triangles_evaluated_instances": 993752,
-  "mesh_objects": 988,
+  "vertices_evaluated_instances": 700148,
+  "polygons_evaluated_instances": 601067,
+  "triangles_evaluated_instances": 1065680,
+  "mesh_objects": 991,
   "unique_source_meshes": 356,
   "objects": [
     {
@@ -32,333 +32,333 @@
     },
     {
       "name": "Detailed coconut palm / linked master",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 01",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 02",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 03",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 04",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 05",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 06",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 07",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 08",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 09",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 10",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 11",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 12",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 13",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 14",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 15",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 16",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 17",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 18",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 19",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 20",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 21",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 22",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 23",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 24",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 25",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 26",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 27",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 28",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 29",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 30",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 31",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 32",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 33",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 34",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 35",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 36",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 37",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 38",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 39",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 40",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 41",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 42",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 43",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 44",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 45",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 46",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 47",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 48",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 49",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 50",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 51",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 52",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 53",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Coconut palm 54",
-      "vertices": 5646,
-      "polygons": 4820,
-      "triangles": 8664
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     },
     {
       "name": "Eroded granite master 0",
@@ -5933,6 +5933,24 @@
       "vertices": 482,
       "polygons": 512,
       "triangles": 960
+    },
+    {
+      "name": "Coastal foreground palm 0",
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
+    },
+    {
+      "name": "Coastal foreground palm 1",
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
+    },
+    {
+      "name": "Coastal foreground palm 2",
+      "vertices": 7230,
+      "polygons": 5612,
+      "triangles": 9456
     }
   ]
 }

@@ -1,0 +1,350 @@
+{
+  "generated_utc": "2026-12-03T05:20:44.903672+00:00",
+  "files": [
+    {
+      "path": "ASSET-HANDOFF.md",
+      "bytes": 5772,
+      "sha256": "b41ea7258bf29048ed2c96fca174ae267484fc89b9c39239518d0fd0bf0aca9a"
+    },
+    {
+      "path": "BLENDER-REPORT.md",
+      "bytes": 11110,
+      "sha256": "40c6c828dbd532c6679058ca738f8794edd7c9b08eaf0f265084db9525616f7c"
+    },
+    {
+      "path": "asset-verification.json",
+      "bytes": 15719,
+      "sha256": "b2ca69a84810d589e0b8e8b2640052ac344c46f59155f8eb3a797d82a9a52fe9"
+    },
+    {
+      "path": "buggy-balanced-lod1.glb",
+      "bytes": 2625992,
+      "sha256": "a6f95ae553cae40d83d8869ea515c9fb28c81b2f7ddb494ba5476d7e61135089"
+    },
+    {
+      "path": "buggy-balanced.glb",
+      "bytes": 5389656,
+      "sha256": "85bf1d0a35c5f811e8847c061b15f6efbaedf4f88ef4cdf7e4c9d74385c2dd01"
+    },
+    {
+      "path": "buggy-drift-lod1.glb",
+      "bytes": 2625988,
+      "sha256": "2cd049849f32004f35725a5bf17176bd61ad323e0c9ce4e63ff932eb04fd9617"
+    },
+    {
+      "path": "buggy-drift.glb",
+      "bytes": 5389652,
+      "sha256": "3428ee06d8c5666c156adeb1b43a53173193d69d10a57270898f2a4621b93742"
+    },
+    {
+      "path": "buggy-export-optimization.json",
+      "bytes": 400,
+      "sha256": "94098d4940fb3e2f2ba15b0cf16f7051d84f36c3780cf4b175e7f93ddef19ea6"
+    },
+    {
+      "path": "buggy-lod1.glb",
+      "bytes": 2625988,
+      "sha256": "f957ade93b433ed4526c23c5bb151451d2f3c1f37d9a30c9bd0edcf0f8c7ceea"
+    },
+    {
+      "path": "buggy-stats.json",
+      "bytes": 73121,
+      "sha256": "c2389d4bcd48493ec270f31da25f4ec8671be2b2469cc454fb2e7186c65d30ea"
+    },
+    {
+      "path": "buggy-variants.json",
+      "bytes": 674,
+      "sha256": "7770db9c371dae1ff96e83c08a7200b832a1e80a0c0375c13680a463876e0a6d"
+    },
+    {
+      "path": "buggy.blend",
+      "bytes": 1492496,
+      "sha256": "d4d5647b24af155ba64702c8e6fde03fa7af4791973353f4402b558ef86dccd7"
+    },
+    {
+      "path": "buggy.glb",
+      "bytes": 5389652,
+      "sha256": "41401ee9cafb7e1d87aefe79acc7073a871d0814365d836f4b083e567828e669"
+    },
+    {
+      "path": "common.py",
+      "bytes": 14541,
+      "sha256": "7fc6f6fcd5866838416e3f15b3f2c79c50baa4c2b6302a08e8326b25f30acc18"
+    },
+    {
+      "path": "export_instanced.py",
+      "bytes": 895,
+      "sha256": "346c52020350f406c45b8d5799aa07036470637ef266bb1c8bf71b7940359ad9"
+    },
+    {
+      "path": "fix_bridge_foundation.py",
+      "bytes": 696,
+      "sha256": "b7b146bba609b61f309c9519b940394a11105e457bf27a4046403fcaade78ac2"
+    },
+    {
+      "path": "glb_roundtrip.py",
+      "bytes": 2266,
+      "sha256": "5c5adb7e19f5acbd03a18280c71e4ba1dd3374ba1c361f025f5c3802a6bbb120"
+    },
+    {
+      "path": "logs/asset-verification.log",
+      "bytes": 2757,
+      "sha256": "8bf00849cf91394bc848ffdcc8947ce2e626222b8b79e2cc223fc489de06c7f5"
+    },
+    {
+      "path": "logs/buggy-final-batching.log",
+      "bytes": 4403,
+      "sha256": "c2abce54d41b8d76375dd0a78c11a0834cde0959f4ff41c1afa18f58e4106e4c"
+    },
+    {
+      "path": "logs/buggy-quality.log",
+      "bytes": 58737,
+      "sha256": "7451004148e27ee2eabba2da7f0a0f4918d157c78e3be8117740a3475e2ca1ec"
+    },
+    {
+      "path": "logs/buggy.log",
+      "bytes": 357345,
+      "sha256": "f9fb2eb1f7e59cc1ee946372664ce95025b1a6c1865a1fc445f9f622a8cecc09"
+    },
+    {
+      "path": "logs/final-chase.log",
+      "bytes": 211709,
+      "sha256": "100558981fb9851a43af3c0d10c2ff083bbfb90411f0137d91ddab6c1bf4b903"
+    },
+    {
+      "path": "logs/optimization.log",
+      "bytes": 4271,
+      "sha256": "1774e6483142191e288038c8867d5211222412dca694aae64b9c63ebf583edb9"
+    },
+    {
+      "path": "logs/track-final-batching.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/track-instancing.log",
+      "bytes": 30978,
+      "sha256": "2d6f310230fdc3e591fc9844774bc8b68f05e94100b79510139caf0606a005a5"
+    },
+    {
+      "path": "logs/track-polish.log",
+      "bytes": 30973,
+      "sha256": "dac228de1d7be2ef6acf4f33af6a301c3e82a5d52013be1b9cd15ce2004d2e9e"
+    },
+    {
+      "path": "logs/track-quality.log",
+      "bytes": 31036,
+      "sha256": "f20798f24c6792a63eae06cc8f4aa5afc7f8e0ea09c2e1e30d471d0f87022415"
+    },
+    {
+      "path": "logs/track.log",
+      "bytes": 147247,
+      "sha256": "d8e4b2e984f1db6e8bbf60f899ae2419b3dfadb8542e1da250205befa0a9afd2"
+    },
+    {
+      "path": "logs/world-chase.log",
+      "bytes": 214387,
+      "sha256": "cdbd37f082bb8504ed8eca5fd5a838ec280fb0c0b1ae4db32dfbbd9cbf0f62dd"
+    },
+    {
+      "path": "logs/world-instancing.log",
+      "bytes": 33807,
+      "sha256": "88922d5069d8e059c0781ed359abd8a9b017cc350c98503d208929580d2f3acc"
+    },
+    {
+      "path": "logs/world-polish.log",
+      "bytes": 33943,
+      "sha256": "2d2b67a852eae0f15988430af37dbae3eaf2fa1a662777c77154a1d56e286181"
+    },
+    {
+      "path": "logs/world-quality.log",
+      "bytes": 33866,
+      "sha256": "9742f99b7d6e5cf8bc283c8624c6bd4fe4bfe020aa22dd8e27973cbce991dec0"
+    },
+    {
+      "path": "logs/world.log",
+      "bytes": 246588,
+      "sha256": "7ae7b1c91dff3cdcd79401676e2da77d723c472d0c8675bd15068a1a59989d5c"
+    },
+    {
+      "path": "make_buggy.py",
+      "bytes": 16807,
+      "sha256": "41207a3f82f97866cbc6b3aa5864f3e92daca82b2fa8dac182aa8b91561d8c23"
+    },
+    {
+      "path": "make_track.py",
+      "bytes": 14505,
+      "sha256": "c2f2ba5c6efaf9f7cdaa177968dd707894cff35996aaee2c8e7fecd52beed5c0"
+    },
+    {
+      "path": "make_world.py",
+      "bytes": 25412,
+      "sha256": "6284cc6cec912de5fb3331daa6d7ee0dd700d6f17c5976da9b961bb2363357f3"
+    },
+    {
+      "path": "optimize_exports.py",
+      "bytes": 4449,
+      "sha256": "4797b6d66c9051022cff41dec905fe73d50d991da8bf5377a1874c815eab840f"
+    },
+    {
+      "path": "polish_assets.py",
+      "bytes": 3396,
+      "sha256": "2a32ae227419e608ef279180b8d568d6e03d1ffcdc01b16be4aa4c169a20fc72"
+    },
+    {
+      "path": "previews/buggy-closeup.png",
+      "bytes": 1399432,
+      "sha256": "1448899963f5ace2aa3754413e801eae5c622c44cbecf98c4359f25d6b1e0ed0"
+    },
+    {
+      "path": "previews/initial-audit/buggy-rear-chase.png",
+      "bytes": 1370387,
+      "sha256": "0cabba39563047926e76e6782ce531d71c68a9ee99447f0f07659721dd6954ad"
+    },
+    {
+      "path": "previews/initial-audit/chase-sunset-coast.png",
+      "bytes": 1402927,
+      "sha256": "03117371e8f123eb98a931668ecf0d1869c4d3d52194b21575d8ac8f8a52f8f3"
+    },
+    {
+      "path": "previews/initial-audit/track-blind-crest.png",
+      "bytes": 1103964,
+      "sha256": "aec76a97c1fd69acfc8c128985242fe6e36220195c1f8c58cba030a239e0ee74"
+    },
+    {
+      "path": "previews/initial-audit/track-top.png",
+      "bytes": 1581125,
+      "sha256": "ad7388d1fdcbf82faae1bf846abc4d29484ece624e366d6f662ea9109230ab6d"
+    },
+    {
+      "path": "quality_fixes.py",
+      "bytes": 3239,
+      "sha256": "3abbb3608f80f46808c40462fa99c2566723dfc9fee912f941d9b8a16b8e92f4"
+    },
+    {
+      "path": "render_saved.py",
+      "bytes": 1758,
+      "sha256": "f95cb483eb010f790f966ae3be3529ae11390e98b6790eedb63aa313a7afc26c"
+    },
+    {
+      "path": "textures/Original beach sand-basecolor.png",
+      "bytes": 422910,
+      "sha256": "61b049d26b924af204b0ce0dd5b6a7269caef9f68aa967cbe516c4e646f9bb3a"
+    },
+    {
+      "path": "textures/Original beach sand-normal.png",
+      "bytes": 543268,
+      "sha256": "8ddb950748a96c7b6f7b30538486cda561af88420142e3cd9190a07c11d015f2"
+    },
+    {
+      "path": "textures/Original coastal soil-basecolor.png",
+      "bytes": 398126,
+      "sha256": "b3d9bbe6a5ce643c3074cb446030b2d75b92de0663563fa6426268591ea4e20c"
+    },
+    {
+      "path": "textures/Original coastal soil-normal.png",
+      "bytes": 543255,
+      "sha256": "60a912efaec7c62c5741fe79fce7ec71ca8ea78c012a2abc16c447fa6f45082f"
+    },
+    {
+      "path": "textures/Original dry coastal grass-basecolor.png",
+      "bytes": 346516,
+      "sha256": "74a0581e9ddb056909a6577cec6ab918971d719ec14104f8391301be989875de"
+    },
+    {
+      "path": "textures/Original dry coastal grass-normal.png",
+      "bytes": 543099,
+      "sha256": "671dfd50a073f3a5c19548e654c39e221fff4b7a6e45e7be893ee6e2089c36a4"
+    },
+    {
+      "path": "textures/asphalt-basecolor.png",
+      "bytes": 1517867,
+      "sha256": "4c7b2f283560dc4dab88233bdb2f701429a6c8ad0b0c02a4b4b754f737858b3b"
+    },
+    {
+      "path": "textures/asphalt-normal.png",
+      "bytes": 1906552,
+      "sha256": "4dee5443517e0bb51d3ed3ed0b7600a13e7d6f26e57854cb2e543fcca2735120"
+    },
+    {
+      "path": "textures/asphalt-orm.png",
+      "bytes": 1123121,
+      "sha256": "25839ea9ffabe7741f7713e437e4213a3a9c0405fec59645639bcf2202f0f6dc"
+    },
+    {
+      "path": "textures/ocean-normal.png",
+      "bytes": 247930,
+      "sha256": "ea6a6f4b7bae6eb466b2ff40977a1de9fd9f9e1e681f1ec7b55cbbee2cead47c"
+    },
+    {
+      "path": "textures/sunset-sky.png",
+      "bytes": 169094,
+      "sha256": "6a9b1019aa48ad25e9d5df721b0173d026f7c4139261f8c91d388392ac09fc08"
+    },
+    {
+      "path": "track-centerline.json",
+      "bytes": 448855,
+      "sha256": "4172df366291a2ae2448b0397cab570e87fba96f684a4cb78abcc7d1d7e43517"
+    },
+    {
+      "path": "track-collision.glb",
+      "bytes": 65732,
+      "sha256": "1037a14615fe0bc4b9c16787bce322f398c71d132f2b2eeb99f3c199d96b5d79"
+    },
+    {
+      "path": "track-instanced.glb",
+      "bytes": 11629556,
+      "sha256": "dc54972534cf27e1987afdc5d73931f11205b2809a6153a4ab476b56929c0e58"
+    },
+    {
+      "path": "track-stats.json",
+      "bytes": 86398,
+      "sha256": "bc3b521618b70c73e2283ce63eacfd34cc7b37f630fa9a1712098592935f83c2"
+    },
+    {
+      "path": "track.blend",
+      "bytes": 7488514,
+      "sha256": "eb2fe84e5ad65fd4f84dc9a383171e9475914413a49e681a2bd40f2756ec6396"
+    },
+    {
+      "path": "track.glb",
+      "bytes": 11688260,
+      "sha256": "4a86d1444289facf5623fc4d263794a9d753ad4446df857a7e31df69d052b88b"
+    },
+    {
+      "path": "verify_assets.py",
+      "bytes": 8633,
+      "sha256": "3e46bb1fd5a9cddd33468aa8a99e60f961fe9d0420f5feffd21d67d285df0b8b"
+    },
+    {
+      "path": "world-instanced.glb",
+      "bytes": 9836476,
+      "sha256": "e96f06e687f05f9b256735cb1e2f37feebed8fb7605096a345051723adb7439f"
+    },
+    {
+      "path": "world-metadata.json",
+      "bytes": 725,
+      "sha256": "358ac18e9f672e1062955bba91e23579bfca2f48294e5424d9d02210bb09cb7f"
+    },
+    {
+      "path": "world-stats.json",
+      "bytes": 123290,
+      "sha256": "eb37a48895b04e83e0c2ebed1cd79bf4f91b8ee5e39ebaf67ca2e92fbf29b3dc"
+    },
+    {
+      "path": "world.blend",
+      "bytes": 14865715,
+      "sha256": "50ef44638ceafcbbd9c01a6c3dfb9f281be03e004e5bafd92c25a6741bedff6a"
+    },
+    {
+      "path": "world.glb",
+      "bytes": 9992892,
+      "sha256": "3dfafe76776d7270499f8a10379ffc0aea007672ec34c459c9f4375be9b066f1"
+    },
+    {
+      "path": "write_report.py",
+      "bytes": 10455,
+      "sha256": "215485d8e9dfc4dc30030c34dfcaa6aabfa5b3966571e0bd4770c45fae50320a"
+    }
+  ]
+}
