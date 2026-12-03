@@ -1,0 +1,32 @@
+{
+  "statistics_status": "Proposed asset metadata; gameplay balance NOT TESTED",
+  "variants": [
+    {
+      "id": "speed",
+      "file": "buggy.glb",
+      "color": "Sunset orange",
+      "top_speed_kmh": 208,
+      "acceleration": 1.1,
+      "grip": 0.94,
+      "drift": 1.0
+    },
+    {
+      "id": "balanced",
+      "file": "buggy-balanced.glb",
+      "color": "Lagoon teal",
+      "top_speed_kmh": 196,
+      "acceleration": 1.0,
+      "grip": 1.04,
+      "drift": 0.95
+    },
+    {
+      "id": "drift",
+      "file": "buggy-drift.glb",
+      "color": "Violet",
+      "top_speed_kmh": 202,
+      "acceleration": 1.02,
+      "grip": 0.86,
+      "drift": 1.28
+    }
+  ]
+}

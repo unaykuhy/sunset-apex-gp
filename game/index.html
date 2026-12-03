@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10141d">
+  <meta name="description" content="Sunset Apex GP — an offline 3D coastal buggy racing game.">
+  <title>Sunset Apex GP</title>
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="importmap">
+    {"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}
+  </script>
+</head>
+<body>
+  <main id="game-root" aria-label="Sunset Apex GP racing game">
+    <canvas id="scene" aria-label="Three-dimensional coastal racing circuit"></canvas>
+
+    <section class="hud" id="hud" aria-label="Race information" hidden>
+      <div class="hud-top-left glass">
+        <div class="eyebrow">SUNSET COAST CIRCUIT</div>
+        <div class="race-line"><span id="lap-label">LAP 1 / 3</span><span class="divider"></span><strong id="place-label">1<small>ST</small></strong></div>
+        <div class="subline"><span id="lap-clock">00:00.000</span><span id="delta-clock">BEST —</span></div>
+      </div>
+
+      <div class="hud-event"><span class="live-dot"></span><span id="event-label">COASTAL RUN</span><span id="sector-label">SECTOR 01</span></div>
+
+      <div class="hud-top-right glass">
+        <div class="tower-heading"><span>RACE ORDER</span><span id="remaining-label">3 LAPS</span></div>
+        <ol id="standings" aria-label="Live race standings"></ol>
+      </div>
+
+      <div class="hud-bottom-left glass">
+        <div class="eyebrow">SPLIT TIMES</div>
+        <div class="split-row"><span>S1 <b id="split-one">—</b></span><span>S2 <b id="split-two">—</b></span><span>S3 <b id="split-three">—</b></span></div>
+        <div class="best-row"><span>LAST <b id="last-lap">—</b></span><span>BEST <b id="best-lap">—</b></span></div>
+      </div>
+
+      <div class="hud-speed glass">
+        <div class="speed-read"><strong id="speed-value">000</strong><span>KM/H</span></div>
+        <div class="gear-read">GEAR <b id="gear-value">N</b></div>
+        <div class="speed-track"><i id="speed-fill"></i></div>
+        <div class="vehicle-read"><span id="vehicle-label">07 · SPEED</span><span id="slip-label"></span></div>
+      </div>
+
+      <div class="hud-bottom-right glass">
+        <div class="map-heading"><span>APEX RADAR</span><span id="map-elevation">ELEV 06 M</span></div>
+        <canvas id="minimap" width="300" height="300" aria-label="Heading-up minimap with rivals and next checkpoint"></canvas>
+        <div class="map-footer"><span>CP <b id="checkpoint-value">01 / 48</b></span><span id="progress-text">LAP 00%</span></div>
+      </div>
+
+      <div class="nitro-wrap glass"><div class="nitro-head"><span>APEX NITRO</span><b id="nitro-value">0%</b></div><div class="nitro-track"><i id="nitro-fill"></i></div><div class="nitro-hint" id="nitro-hint">DRIFT TO CHARGE · SHIFT / SPACE</div></div>
+      <div class="lap-progress"><i id="lap-progress-fill"></i><span>START / FINISH</span></div>
+      <div class="warning" id="warning" aria-live="polite"></div>
+      <button class="mute-button" id="mute-button" type="button" aria-label="Mute sound">♫</button>
+      <div class="controls-tip">WASD / ARROWS DRIVE <span>·</span> P PAUSE <span>·</span> R RESET <span>·</span> M MUTE</div>
+    </section>
+
+    <div class="countdown" id="countdown" hidden aria-live="assertive"></div>
+    <div class="toast" id="toast" aria-live="polite"></div>
+
+    <section class="screen menu-screen" id="menu-screen" aria-label="Main menu">
+      <div class="menu-kicker"><span class="live-dot"></span> APEX MOTORSPORTS <span class="menu-line"></span> SEASON 01</div>
+      <div class="menu-layout">
+        <div class="title-block">
+          <div class="title-overline">SOUTH PACIFIC · COASTAL SERIES</div>
+          <h1>SUNSET<br><em>APEX</em><span class="title-gp">GP</span></h1>
+          <p>Chase the last light. Own every apex.</p>
+          <div class="track-pills"><span>3 LAPS</span><span>12 TURNS</span><span>8 DRIVERS</span></div>
+        </div>
+        <div class="garage-panel glass">
+          <div class="garage-head"><span>01 / GARAGE</span><span>SELECT YOUR BUGGY</span></div>
+          <div class="car-select" id="car-select" role="group" aria-label="Choose buggy">
+            <button class="car-card selected" data-car="speed" type="button"><span class="car-num">07</span><span class="car-swatch orange"></span><b>APEX SPEED</b><small>ORANGE · TOP SPEED</small><span class="stat-line">TOP SPEED <i><b style="width:88%"></b></i><strong>208</strong></span><span class="stat-line">CORNERING <i><b style="width:76%"></b></i><strong>94</strong></span><span class="stat-line">DRIFT <i><b style="width:68%"></b></i><strong>100</strong></span></button>
+            <button class="car-card" data-car="balanced" type="button"><span class="car-num">12</span><span class="car-swatch teal"></span><b>APEX BALANCED</b><small>TEAL · ALL ROUND</small><span class="stat-line">TOP SPEED <i><b style="width:81%"></b></i><strong>196</strong></span><span class="stat-line">CORNERING <i><b style="width:84%"></b></i><strong>104</strong></span><span class="stat-line">DRIFT <i><b style="width:64%"></b></i><strong>95</strong></span></button>
+            <button class="car-card" data-car="drift" type="button"><span class="car-num">03</span><span class="car-swatch violet"></span><b>APEX DRIFT</b><small>VIOLET · LOOSE SETUP</small><span class="stat-line">TOP SPEED <i><b style="width:84%"></b></i><strong>202</strong></span><span class="stat-line">CORNERING <i><b style="width:69%"></b></i><strong>86</strong></span><span class="stat-line">DRIFT <i><b style="width:94%"></b></i><strong>128</strong></span></button>
+          </div>
+          <div class="garage-foot"><button class="start-button" id="start-race" type="button"><span>START RACE</span><b>↗</b></button><button class="time-trial" id="time-trial" type="button">TIME TRIAL <span>SOLO RUN</span></button></div>
+        </div>
+      </div>
+      <div class="menu-footer"><span>WASD / ARROWS · DRIVE</span><span>SHIFT / SPACE · NITRO</span><span>R · RESET TRACK</span><span>P · PAUSE</span></div>
+    </section>
+
+    <section class="screen pause-screen" id="pause-screen" hidden>
+      <div class="pause-card glass"><div class="eyebrow">PIT LANE HOLD</div><h2>RACE<br><em>PAUSED</em></h2><p>The coast can wait.</p><button id="resume-race" class="start-button" type="button">RESUME <b>↗</b></button><button id="restart-race" class="secondary-button" type="button">RESTART RACE</button><button id="back-menu" class="secondary-button" type="button">RETURN TO GARAGE</button><div class="pause-controls">P / ESC RESUME&nbsp;&nbsp; · &nbsp;&nbsp;R RESET CAR</div></div>
+    </section>
+
+    <section class="screen results-screen" id="results-screen" hidden>
+      <div class="results-card glass"><div class="eyebrow">CHEQUERED FLAG · SUNSET COAST</div><h2 id="result-title">PODIUM</h2><p id="result-subtitle">Final classification</p><div class="podium" id="podium"></div><div class="result-stat"><span>BEST LAP</span><b id="result-best">—</b><span>RACE TIME</span><b id="result-time">—</b></div><button id="race-again" class="start-button" type="button">RACE AGAIN <b>↗</b></button><button id="results-menu" class="secondary-button" type="button">RETURN TO GARAGE</button></div>
+    </section>
+
+    <div class="loading" id="loading"><div class="loading-logo">SUNSET <em>APEX</em></div><div class="loading-track"><i></i></div><p id="loading-text">PREPARING THE GRID</p></div>
+    <p class="sr-only" id="screen-reader-status" role="status" aria-live="polite"></p>
+  </main>
+  <script type="module" src="./src/game.js"></script>
+</body>
+</html>
