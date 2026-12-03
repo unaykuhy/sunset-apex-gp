@@ -529,7 +529,7 @@ class SunsetRacer {
     ui.remaining.textContent = this.raceMode === 'time-trial' ? 'TIME TRIAL' : `${Math.max(0, 3 - lapIndex)} LAPS`;
     ui.split.forEach((el, i) => el.textContent = this.sectorTimes[i] == null ? '—' : fmt(this.sectorTimes[i]));
     ui.lastLap.textContent = Number.isFinite(this.lastLapTime) ? fmt(this.lastLapTime) : '—'; ui.bestLap.textContent = Number.isFinite(this.bestLapTime) ? fmt(this.bestLapTime) : '—';
-    const kmh = Math.round(Math.abs(this.playerSpeed) * 3.6); ui.speed.textContent = String(kmh).padStart(3, '0');
+    const kmh = Math.round(Math.abs(this.playerSpeed) * 3.6); ui.speed.textContent = String(kmh);
     ui.gear.textContent = this.playerSpeed < -1 ? 'R' : this.playerSpeed < 1.4 ? 'N' : String(clamp(Math.floor(kmh / 35) + 1, 1, 6));
     ui.speedFill.style.width = `${clamp(kmh / car.meta.top_speed_kmh * 100, 0, 100)}%`; ui.vehicle.textContent = `${car.meta.number} · ${car.meta.name}`; ui.slip.textContent = slip ? 'SLIPSTREAM' : boosting ? 'BOOST' : '';
     ui.nitro.textContent = `${Math.round(this.nitro * 100)}%`; ui.nitroFill.style.width = `${this.nitro * 100}%`; ui.nitroHint.textContent = boosting ? 'BOOST ACTIVE' : 'DRIFT TO CHARGE · SHIFT / SPACE';
