@@ -1,3 +1,9 @@
+// SUNSET APEX GP is an offline-ready coast-circuit racer, packaged here with its
+// browser game and screenshots for the entry dossier. This entrypoint copies
+// those deliverables and writes the dossier without changing the game itself.
+// Its dossier limits are 160 KiB of text, four screenshots of 256 KiB each,
+// and a game tree of 993 entries and 48 MiB, with paths capped at 1,000 bytes.
+
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
