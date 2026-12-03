@@ -76,6 +76,7 @@ class SunsetRacer {
     this.scene = new THREE.Scene(); this.scene.background = new THREE.Color('#da9267'); this.scene.fog = new THREE.FogExp2('#d99370', .00037);
     this.camera = new THREE.PerspectiveCamera(65, window.innerWidth / window.innerHeight, .08, 2400);
     this.camera.position.set(-92, 11, 171);
+    this.cameraMode = new URLSearchParams(window.location.search).get('camera') === 'top' ? 'top' : 'chase';
     this.clock = new THREE.Clock(); this.raycaster = new THREE.Raycaster(); this.raycaster.far = 80; this.raycaster.firstHitOnly = true;
     this.tmpRay = V3(); this.tmpTarget = V3(); this.tmpLook = V3(); this.tmpRight = V3(); this.tmpForward = V3(); this.tmpCam = V3();
     this.sky = this.makeSky(); this.scene.add(this.sky);
@@ -299,10 +300,11 @@ class SunsetRacer {
   returnToMenu() { this.mode = 'menu'; ui.hud.hidden = true; ui.pause.hidden = true; ui.results.hidden = true; ui.menu.hidden = false; this.keys.clear(); this.positionGrid(); this.raceCars.forEach((c, i) => c.root.visible = i === 0); this.lastTime = performance.now(); }
 
   onKeyDown(e) {
-    const handled = ['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','KeyW','KeyA','KeyS','KeyD','Space','ShiftLeft','ShiftRight','KeyR','KeyP','Escape','KeyM'];
+    const handled = ['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','KeyW','KeyA','KeyS','KeyD','Space','ShiftLeft','ShiftRight','KeyR','KeyP','Escape','KeyM','KeyC'];
     if (handled.includes(e.code)) e.preventDefault();
     if (e.repeat) return;
     if (e.code === 'KeyM') { this.toggleMute(); return; }
+    if (e.code === 'KeyC') { this.toggleCamera(); return; }
     if ((e.code === 'KeyP' || e.code === 'Escape') && (this.mode === 'race' || this.mode === 'countdown')) { this.pauseGame(); return; }
     if ((e.code === 'KeyP' || e.code === 'Escape') && this.mode === 'paused') { this.resume(); return; }
     if (e.code === 'KeyR' && (this.mode === 'race' || this.mode === 'paused')) { this.resetCar(); return; }
@@ -464,6 +466,7 @@ class SunsetRacer {
   }
 
   updateBumpsAndCamera(dt, bumpy, drift) {
+    if (this.cameraMode === 'top') { this.updateTopDownCamera(); return; }
     const bump = bumpy ? Math.abs(Math.sin(this.playerProgress * 3.2)) * .2 : 0;
     this.shake = Math.max(bump, this.shake - dt * 1.5);
     const player = this.playerCar; const fwd = player.tangent;
@@ -480,9 +483,25 @@ class SunsetRacer {
 
   updateMenuCamera(dt) {
     this.menuTime += dt; const player = this.playerCar; if (!player) return;
+    if (this.cameraMode === 'top') { this.updateTopDownCamera(); return; }
     const angle = this.menuTime * .055; const p = player.root.position;
     this.camera.position.set(p.x + Math.sin(angle) * 24, p.y + 10 + Math.sin(angle * .7) * 2, p.z + Math.cos(angle) * 24);
     this.camera.lookAt(p.x, p.y + .45, p.z); this.camera.fov = 57; this.camera.updateProjectionMatrix();
+  }
+
+  updateTopDownCamera() {
+    const player = this.playerCar; if (!player) return;
+    const p = player.root.position, f = player.tangent;
+    this.camera.position.set(p.x, p.y + 105, p.z);
+    this.camera.up.set(f.x, 0, f.z).normalize();
+    this.camera.lookAt(p.x, p.y, p.z);
+    this.camera.fov = 65; this.camera.updateProjectionMatrix();
+  }
+
+  toggleCamera() {
+    this.cameraMode = this.cameraMode === 'top' ? 'chase' : 'top';
+    if (this.cameraMode === 'top') this.updateTopDownCamera();
+    else this.camera.up.copy(UP);
   }
 
   updatePickups(dt) {
@@ -528,8 +547,9 @@ class SunsetRacer {
     const ctx = this.mapCtx, w = ui.minimap.width, h = ui.minimap.height, cx = w / 2, cy = h / 2;
     ctx.clearRect(0, 0, w, h); ctx.fillStyle = 'rgba(11,16,24,.58)'; ctx.fillRect(0, 0, w, h);
     const p = this.playerCar.position, forward = this.playerCar.tangent, right = this.playerCar.right;
-    this.mapScale = damp(this.mapScale, this.playerSpeed > 38 ? .56 : this.playerSpeed > 17 ? .42 : .32, 2, .016);
-    const viewRange = Math.floor(150 * this.mapScale / (this.trackLength / this.samples.length)); const count = this.samples.length;
+    this.mapScale = damp(this.mapScale, this.playerSpeed > 38 ? .42 : this.playerSpeed > 17 ? .38 : .32, 2, .016);
+    const viewRadiusM = 365, count = this.samples.length;
+    const viewRange = Math.ceil(viewRadiusM / (this.trackLength / count));
     const xy = (sample) => { const dx = sample.position[0] - p.x, dy = sample.position[2] - p.y, dz = -sample.position[1] - p.z; return [cx + (dx * right.x + dz * right.z) * this.mapScale, cy - (dx * forward.x + dy * forward.y + dz * forward.z) * this.mapScale]; };
     const elevationColor = (y) => y > 17 ? '#e6c59d' : y > 10 ? '#a9d0c5' : '#70a9ae';
     ctx.lineJoin = 'round'; ctx.lineCap = 'round';
@@ -538,25 +558,44 @@ class SunsetRacer {
       const a = this.samples[mod(centerIndex + k, count)], b = this.samples[mod(centerIndex + k + 1, count)]; const pa = xy(a), pb = xy(b);
       if ((pa[0] < -8 && pb[0] < -8) || (pa[0] > w + 8 && pb[0] > w + 8) || (pa[1] < -8 && pb[1] < -8) || (pa[1] > h + 8 && pb[1] > h + 8)) continue;
       ctx.strokeStyle = 'rgba(255,223,188,.16)'; ctx.lineWidth = 9; ctx.beginPath(); ctx.moveTo(pa[0], pa[1]); ctx.lineTo(pb[0], pb[1]); ctx.stroke();
-      ctx.strokeStyle = elevationColor((a.position[2] + b.position[2]) * .5); ctx.lineWidth = 4.1; ctx.beginPath(); ctx.moveTo(pa[0], pa[1]); ctx.lineTo(pb[0], pb[1]); ctx.stroke();
+      ctx.strokeStyle = elevationColor((a.position[1] + b.position[1]) * .5); ctx.lineWidth = 4.1; ctx.beginPath(); ctx.moveTo(pa[0], pa[1]); ctx.lineTo(pb[0], pb[1]); ctx.stroke();
       ctx.strokeStyle = 'rgba(14,23,32,.86)'; ctx.lineWidth = 1.1; ctx.beginPath(); ctx.moveTo(pa[0], pa[1]); ctx.lineTo(pb[0], pb[1]); ctx.stroke();
     }
     const next = this.checkpoints[this.expectedCp]; if (next) {
       const cpP = mod(next.s_m - this.startS, this.trackLength); const cpFrame = this.positionOnTrack(this.startS + cpP, 0, this.tmpMapFrame || (this.tmpMapFrame = { position: V3(), tangent: V3(), right: V3(), bank: 0, halfWidth: 0 }));
-      const delta = cpFrame.position.distanceTo(p); if (delta < 165) {
-        const mapPoint = [cx + ((cpFrame.position.x - p.x) * right.x + (cpFrame.position.z - p.z) * right.z) * this.mapScale, cy - ((cpFrame.position.x - p.x) * forward.x + (cpFrame.position.z - p.z) * forward.z) * this.mapScale];
-        const pulse = 4 + (Math.sin(performance.now() * .006) + 1) * 2;
-        ctx.strokeStyle = '#ffe5ae'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(mapPoint[0], mapPoint[1], pulse, 0, Math.PI * 2); ctx.stroke();
-      }
+      const mapPoint = [cx + ((cpFrame.position.x - p.x) * right.x + (cpFrame.position.z - p.z) * right.z) * this.mapScale, cy - ((cpFrame.position.x - p.x) * forward.x + (cpFrame.position.z - p.z) * forward.z) * this.mapScale];
+      const pulse = 4 + (Math.sin(performance.now() * .006) + 1) * 2;
+      ctx.strokeStyle = '#ffe5ae'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(mapPoint[0], mapPoint[1], pulse, 0, Math.PI * 2); ctx.stroke();
     }
-    for (const car of this.raceCars) {
-      if (!car.root.visible || car.player) continue;
-      if (car.trail.length > 1) { ctx.strokeStyle = 'rgba(250,228,199,.25)'; ctx.lineWidth = 1; ctx.beginPath(); car.trail.forEach((v, i) => { const x = cx + ((v.x - p.x) * right.x + (v.z - p.z) * right.z) * this.mapScale; const y = cy - ((v.x - p.x) * forward.x + (v.z - p.z) * forward.z) * this.mapScale; i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke(); }
-      const x = cx + ((car.position.x - p.x) * right.x + (car.position.z - p.z) * right.z) * this.mapScale; const y = cy - ((car.position.x - p.x) * forward.x + (car.position.z - p.z) * forward.z) * this.mapScale;
-      if (x < 3 || x > w - 3 || y < 3 || y > h - 3) continue;
-      ctx.fillStyle = car.meta.color; ctx.shadowColor = car.meta.color; ctx.shadowBlur = 7; ctx.beginPath(); ctx.arc(x, y, 4.2, 0, Math.PI * 2); ctx.fill(); ctx.shadowBlur = 0;
+    const rivals = this.raceCars.filter((car) => car.root.visible && !car.player).map((car) => ({
+      car,
+      x: cx + ((car.position.x - p.x) * right.x + (car.position.z - p.z) * right.z) * this.mapScale,
+      y: cy - ((car.position.x - p.x) * forward.x + (car.position.z - p.z) * forward.z) * this.mapScale,
+    }));
+    const clustered = rivals.filter((dot) => Math.hypot(dot.x - cx, dot.y - cy) < 19);
+    if (clustered.length > 1) clustered.forEach((dot, i) => {
+      const angle = -Math.PI / 2 + i / clustered.length * Math.PI * 2;
+      dot.displayX = cx + Math.cos(angle) * 21;
+      dot.displayY = cy + Math.sin(angle) * 21;
+      ctx.strokeStyle = 'rgba(250,228,199,.38)'; ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.moveTo(dot.x, dot.y); ctx.lineTo(dot.displayX, dot.displayY); ctx.stroke();
+    });
+    for (const { car } of this.raceCars) {
+      if (!car.root.visible || car.player || car.trail.length < 2) continue;
+      ctx.strokeStyle = 'rgba(250,228,199,.62)'; ctx.lineWidth = 1.8; ctx.beginPath();
+      car.trail.forEach((v, i) => {
+        const x = cx + ((v.x - p.x) * right.x + (v.z - p.z) * right.z) * this.mapScale;
+        const y = cy - ((v.x - p.x) * forward.x + (v.z - p.z) * forward.z) * this.mapScale;
+        i ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+      }); ctx.stroke();
     }
-    ctx.fillStyle = '#ffe8c6'; ctx.shadowColor = '#ffb86b'; ctx.shadowBlur = 12; ctx.beginPath(); ctx.arc(cx, cy, 5.2, 0, Math.PI * 2); ctx.fill(); ctx.shadowBlur = 0;
+    ctx.fillStyle = '#ffe8c6'; ctx.shadowColor = '#ffb86b'; ctx.shadowBlur = 12; ctx.beginPath(); ctx.arc(cx, cy, 4.8, 0, Math.PI * 2); ctx.fill(); ctx.shadowBlur = 0;
+    for (const dot of rivals) {
+      const x = dot.displayX ?? dot.x, y = dot.displayY ?? dot.y;
+      if (x < 8 || x > w - 8 || y < 8 || y > h - 8) continue;
+      ctx.fillStyle = dot.car.meta.color; ctx.shadowColor = dot.car.meta.color; ctx.shadowBlur = 7; ctx.beginPath(); ctx.arc(x, y, 5.5, 0, Math.PI * 2); ctx.fill(); ctx.shadowBlur = 0;
+      ctx.strokeStyle = 'rgba(8,13,20,.98)'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(x, y, 5.5, 0, Math.PI * 2); ctx.stroke();
+    }
     ctx.strokeStyle = 'rgba(255,239,218,.92)'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(cx, cy - 12); ctx.lineTo(cx - 5, cy - 3); ctx.lineTo(cx + 5, cy - 3); ctx.closePath(); ctx.stroke();
   }
 
@@ -599,6 +638,14 @@ class SunsetRacer {
 
   updateCameraOnly(dt) {
     const player = this.playerCar; if (!player) return;
+    if (this.cameraMode === 'top') { this.updateTopDownCamera(); return; }
+    if (this.mode === 'paused') {
+      const f = player.tangent, p = player.root.position;
+      this.camera.up.copy(UP);
+      this.camera.position.set(p.x - f.x * 9.4 + player.right.x * this.playerDriftYaw * 3.2, p.y + 4.5, p.z - f.z * 9.4 + player.right.z * this.playerDriftYaw * 3.2);
+      this.camera.lookAt(p.x + f.x * 7, p.y + 1.35, p.z + f.z * 7);
+      return;
+    }
     if (this.mode === 'countdown') {
       const f = player.tangent; const desired = player.root.position.clone().add(V3(-f.x * 9, 4.2, -f.z * 9)); this.camera.position.lerp(desired, 1 - Math.exp(-dt * 2.8)); this.camera.lookAt(player.root.position.x, player.root.position.y + .8, player.root.position.z);
     }
